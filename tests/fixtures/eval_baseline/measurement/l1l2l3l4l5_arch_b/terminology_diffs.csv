@@ -1,0 +1,5 @@
+source_field,source_value_type,relationship_type,source_label,chosen_code,chosen_concept_name,expected_code,expected_display_name,classification,note,affected_rows
+lab_name,name,name_alias,LVEF,33878-0,LVEF,10230-1,Left ventricular Ejection fraction,likely_wrong,"LVEF should resolve to an ejection-fraction concept, not a generic flow measurement.",8
+lab_name,name,name_alias,NYHA functional class,93124-6,NYHA functional class,88020-3,Functional capacity NYHA,likely_wrong,NYHA labels should resolve to NYHA-specific LOINC concepts.,3
+lab_name,name,name_alias,Whole blood CO2,2027-1,Whole blood CO2,20565-8,Carbon dioxide  total [Moles/volume] in Blood,likely_wrong,Chosen terminology does not preserve the reviewed source semantics.,7
+lab_name,name,name_alias,eGFR MDRD,48642-3,eGFR MDRD,33914-3,Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M,likely_wrong,Chosen terminology does not preserve the reviewed source semantics.,28

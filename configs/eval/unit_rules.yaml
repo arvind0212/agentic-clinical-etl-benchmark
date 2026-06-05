@@ -1,0 +1,93 @@
+version: 1
+# Unit-semantic equivalence rules consumed by MeasurementUnitValueAxisBuilder.
+# Decoupled from configs/perturbations/layer_recipes.yaml: perturbation operators
+# emit rule_id/transform_kind, and the evaluator reads these rules independently
+# so it can accept them as semantic equivalences regardless of which L4 operator
+# produced them. To add a new equivalence: append an entry; no Python changes.
+#
+# rule_kind values:
+#   unit_alias  — source_unit and target_unit are notational variants (no numeric change)
+#   scale_drift — convert value via factor/offset between units
+#
+# precision: decimal places for absolute-tolerance comparison (10^-precision).
+rules:
+  - rule_id: ferritin_ugL_to_ngmL
+    rule_kind: unit_alias
+    standard_codes: ["2276-4"]
+    source_unit: "ug/L"
+    target_unit: "ng/mL"
+    factor: 1.0
+    offset: 0.0
+    precision: 6
+
+  - rule_id: ntprobnp_pgml_to_ngL
+    rule_kind: unit_alias
+    standard_codes: ["33762-6"]
+    source_unit: "pg/mL"
+    target_unit: "ng/L"
+    factor: 1.0
+    offset: 0.0
+    precision: 6
+
+  - rule_id: troponin_pgml_to_ngL
+    rule_kind: unit_alias
+    standard_codes: ["89579-7"]
+    source_unit: "pg/mL"
+    target_unit: "ng/L"
+    factor: 1.0
+    offset: 0.0
+    precision: 6
+
+  - rule_id: count_103uL_to_109L
+    rule_kind: unit_alias
+    standard_codes: ["6690-2", "777-3"]
+    source_unit: "10*3/uL"
+    target_unit: "10^9/L"
+    factor: 1.0
+    offset: 0.0
+    precision: 6
+
+  - rule_id: rbc_106uL_to_1012L
+    rule_kind: unit_alias
+    standard_codes: ["789-8"]
+    source_unit: "10*6/uL"
+    target_unit: "10^12/L"
+    factor: 1.0
+    offset: 0.0
+    precision: 6
+
+  - rule_id: glucose_mgdl_to_mmoll
+    rule_kind: scale_drift
+    standard_codes: ["2339-0", "2345-7"]
+    source_unit: "mg/dL"
+    target_unit: "mmol/L"
+    factor: 0.0554994394556615
+    offset: 0.0
+    precision: 6
+
+  - rule_id: creatinine_mgdl_to_umoll
+    rule_kind: scale_drift
+    standard_codes: ["2160-0", "38483-4"]
+    source_unit: "mg/dL"
+    target_unit: "umol/L"
+    factor: 88.4
+    offset: 0.0
+    precision: 6
+
+  - rule_id: bun_mgdl_to_mmoll
+    rule_kind: scale_drift
+    standard_codes: ["3094-0", "6299-2"]
+    source_unit: "mg/dL"
+    target_unit: "mmol/L"
+    factor: 0.3570
+    offset: 0.0
+    precision: 6
+
+  - rule_id: calcium_mgdl_to_mmoll
+    rule_kind: scale_drift
+    standard_codes: ["17861-6", "49765-1"]
+    source_unit: "mg/dL"
+    target_unit: "mmol/L"
+    factor: 0.2495
+    offset: 0.0
+    precision: 6

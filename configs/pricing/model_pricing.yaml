@@ -1,0 +1,24 @@
+schema_version: 1
+currency: USD
+effective_date: "2026-05-10"
+notes: >
+  Prices are deployment-specific Azure/Foundry public retail rates supplied
+  manually from the Azure Retail Prices API / Azure AI Foundry pricing pages.
+  Token usage in run_metadata.json is authoritative; cost is derived post-hoc.
+  Global SKU rates are used where both Global and Data Zone prices exist.
+deployments:
+  gpt-5.5:
+    input_per_1k: 0.005
+    cached_input_per_1k: 0.0005
+    output_per_1k: 0.03
+    source: "Azure Retail Prices API; productName=Azure OpenAI GPT5; skuName=5.5 ShortCo inp/cd inp/opt Gl; converted from 1M-token meters"
+  gpt-5.4:
+    input_per_1k: 0.0025
+    cached_input_per_1k: 0.00025
+    output_per_1k: 0.015
+    source: "Azure Retail Prices API; productName=Azure OpenAI GPT5; skuName=5.4 inp/cd inp/opt Gl; converted from 1M-token meters"
+  Kimi-K2.6:
+    input_per_1k: 0.00095
+    cached_input_per_1k: 0.00095
+    output_per_1k: 0.004
+    source: "Azure Retail Prices API; productName=Azure Kimi; skuName=K2.6 Thinking Inp/Outp glbl; no public cached-input discount listed, cached tokens charged at input rate"

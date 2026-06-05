@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-etl-benchmark"
+version = "0.1.0"
+description = "Synthetic-only benchmark for automated standardisation of clinical tabular data."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "docker>=7.1",
+  "numpy>=1.26",
+  "openai>=1.0",
+  "pandas>=2.2,<3.0",
+  "pyyaml>=6.0",
+  "python-dotenv>=1.0",
+  "tavily-python>=0.5",
+]
+
+[project.optional-dependencies]
+dev = [
+  "matplotlib>=3.10",
+  "pytest>=8.0",
+  "pytest-cov>=5.0",
+  "ruff>=0.4",
+  "seaborn>=0.13",
+  "tabulate>=0.10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+markers = [
+  "slow: marks tests as slow",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

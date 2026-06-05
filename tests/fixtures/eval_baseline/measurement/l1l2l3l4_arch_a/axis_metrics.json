@@ -1,0 +1,156 @@
+{
+  "pk_fk_axis": {
+    "status": "official_scored_axis",
+    "field_names": [
+      "measurement_id",
+      "person_id",
+      "visit_occurrence_id"
+    ],
+    "eligible_comparisons": 3666,
+    "exact_matches": 3666,
+    "exception_matches": 0,
+    "accepted_matches": 3666,
+    "mismatches": 0,
+    "exact_match_rate": 1.0,
+    "accepted_match_rate": 1.0,
+    "duplicate_pk_count": 0,
+    "missing_pk_count": 0,
+    "unexpected_pk_count": 0,
+    "fk_invalid_counts": {
+      "person_id": 0,
+      "visit_occurrence_id": 0
+    }
+  },
+  "temporal_axis": {
+    "status": "official_scored_axis",
+    "field_names": [
+      "measurement_date",
+      "measurement_datetime"
+    ],
+    "eligible_comparisons": 2444,
+    "exact_matches": 2444,
+    "exception_matches": 0,
+    "accepted_matches": 2444,
+    "mismatches": 0,
+    "exact_match_rate": 1.0,
+    "accepted_match_rate": 1.0
+  },
+  "unit_value_axis": {
+    "status": "supplemental_semantic_axis",
+    "field_names": [
+      "unit_source_value",
+      "value_as_number",
+      "range_low",
+      "range_high",
+      "value_source_value"
+    ],
+    "eligible_rows": 1222,
+    "exact_row_matches": 899,
+    "semantic_equivalent_rows": 323,
+    "accepted_row_matches": 1222,
+    "mismatched_rows": 0,
+    "exact_row_match_rate": 0.7356792144026186,
+    "accepted_row_match_rate": 1.0,
+    "eligible_comparisons": 6110,
+    "exact_matches": 5047,
+    "semantic_equivalent_matches": 1063,
+    "accepted_matches": 6110,
+    "mismatches": 0,
+    "exact_match_rate": 0.8260229132569558,
+    "accepted_match_rate": 1.0,
+    "rows_with_standard_code": 1222,
+    "rows_with_supported_rule": 323,
+    "applied_rule_counts": {
+      "bun_mgdl_to_mmoll": 35,
+      "calcium_mgdl_to_mmoll": 35,
+      "count_103uL_to_109L": 66,
+      "creatinine_mgdl_to_umoll": 35,
+      "ferritin_ugL_to_ngmL": 28,
+      "glucose_mgdl_to_mmoll": 35,
+      "ntprobnp_pgml_to_ngL": 28,
+      "rbc_106uL_to_1012L": 33,
+      "troponin_pgml_to_ngL": 28
+    },
+    "fields": {
+      "unit_source_value": {
+        "comparison_mode": "string_normalized",
+        "status": "supplemental_semantic",
+        "eligible_rows": 1222,
+        "exact_matches": 899,
+        "semantic_equivalent_matches": 323,
+        "accepted_matches": 1222,
+        "mismatches": 0,
+        "exact_match_rate": 0.7356792144026186,
+        "accepted_match_rate": 1.0
+      },
+      "value_as_number": {
+        "comparison_mode": "decimal_exact_nullable",
+        "status": "supplemental_semantic",
+        "eligible_rows": 1222,
+        "exact_matches": 1082,
+        "semantic_equivalent_matches": 140,
+        "accepted_matches": 1222,
+        "mismatches": 0,
+        "exact_match_rate": 0.8854337152209493,
+        "accepted_match_rate": 1.0
+      },
+      "range_low": {
+        "comparison_mode": "decimal_exact_nullable",
+        "status": "supplemental_semantic",
+        "eligible_rows": 1222,
+        "exact_matches": 1082,
+        "semantic_equivalent_matches": 140,
+        "accepted_matches": 1222,
+        "mismatches": 0,
+        "exact_match_rate": 0.8854337152209493,
+        "accepted_match_rate": 1.0
+      },
+      "range_high": {
+        "comparison_mode": "decimal_exact_nullable",
+        "status": "supplemental_semantic",
+        "eligible_rows": 1222,
+        "exact_matches": 1082,
+        "semantic_equivalent_matches": 140,
+        "accepted_matches": 1222,
+        "mismatches": 0,
+        "exact_match_rate": 0.8854337152209493,
+        "accepted_match_rate": 1.0
+      },
+      "value_source_value": {
+        "comparison_mode": "string_normalized",
+        "status": "supplemental_semantic",
+        "eligible_rows": 1222,
+        "exact_matches": 902,
+        "semantic_equivalent_matches": 320,
+        "accepted_matches": 1222,
+        "mismatches": 0,
+        "exact_match_rate": 0.7381342062193126,
+        "accepted_match_rate": 1.0
+      }
+    },
+    "promoted_to_official_accepted_score": true
+  },
+  "terminology_axis": {
+    "status": "supplemental_review_only",
+    "source_file": "data/noisy/expanded-run/L1+L2+L3+L4/L1+L2+L3+L4_lab_result.csv",
+    "truth_source": "data/noisy/expanded-run/L1+L2+L3+L4/source_term_map.csv",
+    "label_field": "lab_name",
+    "review_channels": [
+      {
+        "source_field": "lab_name",
+        "source_value_type": "name",
+        "relationship_types": [],
+        "match_policy": "row_specific"
+      }
+    ],
+    "reviewed_source_labels": 50,
+    "exact_source_labels": 43,
+    "mismatched_source_labels": 7,
+    "affected_rows_total": 82,
+    "classification_counts": {
+      "likely_wrong": 7,
+      "acceptable_alternate": 0,
+      "ambiguous_alias": 0
+    }
+  }
+}

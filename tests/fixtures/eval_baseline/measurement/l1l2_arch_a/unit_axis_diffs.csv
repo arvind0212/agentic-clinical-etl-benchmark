@@ -1,0 +1,4 @@
+pk,standard_code,field,truth_value,agent_value,outcome,rule_id,transform_kind,note
+119,88020-3,value_as_number,,3.0,mismatch,,,Numeric mismatch is not covered by a reviewed unit-conversion rule.
+236,88020-3,value_as_number,,3.0,mismatch,,,Numeric mismatch is not covered by a reviewed unit-conversion rule.
+1147,88020-3,value_as_number,,2.0,mismatch,,,Numeric mismatch is not covered by a reviewed unit-conversion rule.

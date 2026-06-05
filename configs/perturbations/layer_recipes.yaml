@@ -1,0 +1,725 @@
+version: 1
+description: >
+  Deterministic noise layer definitions for LLM agent benchmarking.
+  No probability parameters — operators are fully deterministic given a seed.
+
+layers:
+  L1:
+    name: representation_localization
+    description: >
+      Surface-form variation where meaning is preserved but representation differs.
+      All perturbations are reversible, produce no row-count changes, and cause
+      no semantic loss.
+    operators:
+      # Application order matters — operators run in this sequence
+      - id: null_sentinel
+        description: Replace NaN/None with a per-table string sentinel
+        sentinel_pool:
+          - "NULL"
+          - "NA"
+          - "N/A"
+          - "--"
+          - "None"
+          - "missing"
+        nullable_fields:
+          canonical_patient:
+            - race
+          canonical_encounter:
+            - discharge_datetime
+            - department
+          canonical_lab_result:
+            - specimen_type
+            - collection_datetime
+            - result_value
+            - result_text
+            - result_value_raw
+            - value_code
+            - value_code_system
+            - result_unit
+            - reference_range_low
+            - reference_range_high
+            - abnormal_flag
+            - result_status
+            - priority
+            - comments
+          canonical_med_order:
+            - generic_name
+            - strength
+            - dose_value
+            - dose_unit
+            - route
+            - frequency
+            - form
+            - prn_flag
+            - order_datetime
+            - stop_datetime
+            - order_status
+            - indication
+            - quantity
+            - days_supply
+            - refills
+          canonical_med_admin:
+            - med_order_id
+            - admin_end_datetime
+            - dose_given
+            - dose_given_unit
+            - route
+            - infusion_rate
+            - infusion_rate_unit
+            - admin_type
+
+      - id: boolean_encoding_drift
+        description: Replace boolean True/False with string encoding pair
+        encoding_pairs:
+          - ["Y", "N"]
+          - ["Yes", "No"]
+          - ["1", "0"]
+          - ["T", "F"]
+        target_fields:
+          canonical_med_order:
+            - prn_flag
+
+      - id: decimal_comma
+        description: Replace decimal dot with comma in float columns
+        target_fields:
+          canonical_lab_result:
+            - result_value
+            - reference_range_low
+            - reference_range_high
+          canonical_med_order:
+            - dose_value
+            - quantity
+          canonical_med_admin:
+            - dose_given
+            - infusion_rate
+
+      - id: capitalization_drift
+        description: Replace canonical categorical values with alternative surface forms
+        mappings:
+          canonical_patient:
+            sex:
+              M: ["Male", "MALE", "male"]
+              F: ["Female", "FEMALE", "female"]
+          canonical_encounter:
+            encounter_type:
+              inpatient: ["Inpatient", "INPATIENT", "IP"]
+              outpatient: ["Outpatient", "OUTPATIENT", "OP"]
+              emergency: ["Emergency", "EMERGENCY", "ED"]
+              icu: ["ICU", "Intensive Care"]
+          canonical_lab_result:
+            abnormal_flag:
+              H: ["High", "HIGH"]
+              L: ["Low", "LOW"]
+              A: ["Abnormal", "ABN"]
+            result_status:
+              final: ["Final", "FINAL", "F"]
+              preliminary: ["Preliminary", "PRELIM"]
+              corrected: ["Corrected", "AMENDED"]
+            priority:
+              routine: ["Routine", "ROUTINE", "R"]
+              stat: ["Stat", "STAT", "S"]
+            specimen_type:
+              Blood: ["BLOOD", "Whole Blood", "WB"]
+              Serum: ["SERUM", "serum"]
+              Urine: ["URINE", "urine"]
+          canonical_med_order:
+            route:
+              oral: ["Oral", "PO", "ORAL"]
+              IV: ["Intravenous", "INTRAVENOUS", "iv"]
+              inhalation: ["INH", "Inhalation"]
+              subcutaneous: ["SubQ", "SC", "SUBQ"]
+              intramuscular: ["IM", "Intramuscular"]
+            frequency:
+              BID: ["bid", "twice daily"]
+              QD: ["daily", "once daily"]
+              TID: ["tid", "three times daily"]
+              QID: ["qid", "four times daily"]
+              Q6H: ["every 6 hours", "q6h"]
+              Q8H: ["every 8 hours", "q8h"]
+              Q12H: ["every 12 hours", "q12h"]
+              DAILY: ["QD", "Once Daily"]
+            form:
+              tablet: ["TAB", "Tab", "TABLET"]
+              injection: ["INJ", "Injection"]
+              suspension: ["SUSP", "Suspension"]
+              solution: ["SOL", "Solution"]
+              inhaler: ["INH", "Inhaler"]
+            order_status:
+              active: ["Active", "ACTIVE"]
+              completed: ["Completed", "COMPLETE"]
+              cancelled: ["Cancelled", "CANCELED", "Discontinued"]
+          canonical_med_admin:
+            route:
+              oral: ["Oral", "PO", "ORAL"]
+              IV: ["Intravenous", "INTRAVENOUS", "iv"]
+              inhalation: ["INH", "Inhalation"]
+              subcutaneous: ["SubQ", "SC", "SUBQ"]
+              intramuscular: ["IM", "Intramuscular"]
+            admin_type:
+              bolus: ["Bolus", "BOLUS"]
+              continuous: ["Continuous", "CONTINUOUS", "Infusion"]
+              loading: ["Loading", "LOADING"]
+
+      - id: date_format_drift
+        description: Reformat datetime columns to non-ISO format
+        datetime_format_pool:
+          - "%m/%d/%Y %H:%M"
+          - "%d/%m/%Y %H:%M:%S"
+          - "%Y/%m/%d %H:%M:%S"
+          - "%m-%d-%Y %H:%M"
+          - "%d %b %Y %H:%M"
+        date_only_format_pool:
+          - "%m/%d/%Y"
+          - "%d/%m/%Y"
+          - "%d-%b-%Y"
+          - "%Y/%m/%d"
+        target_fields:
+          canonical_patient:
+            date_only:
+              - date_of_birth
+          canonical_encounter:
+            datetime:
+              - admit_datetime
+              - discharge_datetime
+          canonical_lab_result:
+            datetime:
+              - result_datetime
+              - collection_datetime
+          canonical_med_order:
+            datetime:
+              - start_datetime
+              - stop_datetime
+              - order_datetime
+          canonical_med_admin:
+            datetime:
+              - admin_datetime
+              - admin_end_datetime
+
+  L2:
+    name: schema_contract
+    description: >
+      Structural variation within the same five source tables. No tables are
+      added or removed; instead, columns are renamed, split, merged, and reordered
+      in plausible hospital-extract patterns.
+    operators:
+      - id: column_rename
+        description: Rename fields to alternate source-system column names
+        mappings:
+          canonical_patient:
+            date_of_birth: dob
+            sex: gender_code
+            race: race_text
+          canonical_encounter:
+            encounter_type: visit_type
+            department: care_unit
+          canonical_lab_result:
+            test_code: lab_code
+            test_name: lab_name
+            result_value: result_num
+            result_unit: unit
+          canonical_med_order:
+            drug_code: med_code
+            drug_name: medication
+            order_status: status_text
+          canonical_med_admin:
+            drug_code: med_code
+            drug_name: medication
+            med_order_id: linked_order_id
+
+      - id: datetime_split
+        description: Split datetime fields into separate date and time columns
+        mappings:
+          canonical_encounter:
+            admit_datetime:
+              date_field: admit_date
+              time_field: admit_time
+              transform_rule_id: split_admit_datetime
+            discharge_datetime:
+              date_field: discharge_date
+              time_field: discharge_time
+              transform_rule_id: split_discharge_datetime
+          canonical_lab_result:
+            result_datetime:
+              date_field: result_date
+              time_field: result_time
+              transform_rule_id: split_result_datetime
+            collection_datetime:
+              date_field: collection_date
+              time_field: collection_time
+              transform_rule_id: split_collection_datetime
+          canonical_med_order:
+            start_datetime:
+              date_field: start_date
+              time_field: start_time
+              transform_rule_id: split_start_datetime
+            stop_datetime:
+              date_field: stop_date
+              time_field: stop_time
+              transform_rule_id: split_stop_datetime
+            order_datetime:
+              date_field: order_date
+              time_field: order_time
+              transform_rule_id: split_order_datetime
+          canonical_med_admin:
+            admin_datetime:
+              date_field: admin_date
+              time_field: admin_time
+              transform_rule_id: split_admin_datetime
+            admin_end_datetime:
+              date_field: admin_end_date
+              time_field: admin_end_time
+              transform_rule_id: split_admin_end_datetime
+
+      - id: text_field_merge
+        description: Merge multiple source columns into one free-text source field
+        merges:
+          canonical_lab_result:
+            - output_field: reference_range_text
+              input_fields:
+                - reference_range_low
+                - reference_range_high
+              format: reference_range
+              separator: " - "
+              transform_rule_ids:
+                reference_range_low: merge_reference_range_low
+                reference_range_high: merge_reference_range_high
+          canonical_med_order:
+            - output_field: sig
+              input_fields:
+                - dose_value
+                - dose_unit
+                - route
+                - frequency
+                - form
+              format: joined_text
+              separator: " "
+              transform_rule_ids:
+                dose_value: merge_sig_dose_value
+                dose_unit: merge_sig_dose_unit
+                route: merge_sig_route
+                frequency: merge_sig_frequency
+                form: merge_sig_form
+          canonical_med_admin:
+            - output_field: administered_dose
+              input_fields:
+                - dose_given
+                - dose_given_unit
+              format: joined_text
+              separator: " "
+              transform_rule_ids:
+                dose_given: merge_administered_dose_value
+                dose_given_unit: merge_administered_dose_unit
+
+      - id: column_reorder
+        description: Enforce a stable source-side column order
+        column_orders:
+          canonical_patient:
+            - patient_id
+            - dob
+            - gender_code
+            - race_text
+          canonical_encounter:
+            - encounter_id
+            - patient_id
+            - visit_type
+            - admit_date
+            - admit_time
+            - discharge_date
+            - discharge_time
+            - care_unit
+          canonical_lab_result:
+            - lab_result_id
+            - patient_id
+            - encounter_id
+            - lab_code
+            - lab_name
+            - result_date
+            - result_time
+            - specimen_type
+            - collection_date
+            - collection_time
+            - result_num
+            - result_text
+            - result_value_raw
+            - value_code
+            - value_code_system
+            - unit
+            - reference_range_text
+            - abnormal_flag
+            - result_status
+            - priority
+            - comments
+          canonical_med_order:
+            - med_order_id
+            - patient_id
+            - encounter_id
+            - med_code
+            - medication
+            - start_date
+            - start_time
+            - generic_name
+            - strength
+            - prn_flag
+            - order_date
+            - order_time
+            - stop_date
+            - stop_time
+            - status_text
+            - indication
+            - quantity
+            - days_supply
+            - refills
+            - sig
+          canonical_med_admin:
+            - med_admin_id
+            - patient_id
+            - encounter_id
+            - med_code
+            - medication
+            - admin_date
+            - admin_time
+            - linked_order_id
+            - admin_end_date
+            - admin_end_time
+            - administered_dose
+            - route
+            - infusion_rate
+            - infusion_rate_unit
+            - admin_type
+
+  L3:
+    name: terminology_drift
+    description: >
+      Source-side terminology noise on top of the L2 field contract. No rows,
+      tables, or columns are added or removed; only local codes and display
+      names are drifted in a reversible, scenario-consistent way.
+    operators:
+      - id: lab_name_alias_substitution
+        description: Replace canonical lab names with site-style aliases
+        code_field: lab_code
+        name_field: lab_name
+        alias_pools:
+          by_standard_code:
+            "4548-4": ["HbA1c", "A1c blood"]
+            "2339-0": ["Whole blood glucose", "Glucose, whole blood"]
+            "2345-7": ["Serum glucose", "Glucose, serum"]
+            "6299-2": ["Urea nitrogen, whole blood", "BUN, whole blood"]
+            "3094-0": ["BUN, serum", "Urea nitrogen, serum"]
+            "38483-4": ["Whole blood creatinine", "Creatinine, whole blood"]
+            "2160-0": ["Serum creatinine", "Creatinine, serum"]
+            "49765-1": ["Whole blood calcium", "Calcium, whole blood"]
+            "17861-6": ["Calcium, serum", "Serum calcium"]
+            "2947-0": ["Sodium, whole blood", "Na, whole blood"]
+            "2951-2": ["Sodium, serum", "Na, serum"]
+            "6298-4": ["Potassium, whole blood", "K, whole blood"]
+            "2823-3": ["Potassium, serum", "K, serum"]
+            "2069-3": ["Chloride, whole blood", "Cl, whole blood"]
+            "2075-0": ["Chloride, serum", "Cl, serum"]
+            "20565-8": ["Whole blood CO2", "CO2 total, whole blood"]
+            "2028-9": ["CO2 total, serum", "Serum CO2 total"]
+            "33914-3": ["eGFR MDRD"]
+            "10230-1": ["LVEF"]
+            "3016-3": ["TSH"]
+            "3024-7": ["Free T4"]
+            "18262-6": ["LDL-C direct"]
+            "2093-3": ["Total cholesterol"]
+            "2571-8": ["Triglycerides"]
+            "2085-9": ["HDL-C"]
+            "26464-8": ["WBC"]
+            "26453-1": ["RBC"]
+            "718-7": ["Hgb"]
+            "20570-8": ["Hct (calculated)"]
+            "32207-3": ["PDW, whole blood"]
+            "32623-1": ["MPV, whole blood"]
+            "33762-6": ["NT-proBNP, serum"]
+            "30428-7": ["MCV"]
+            "787-2": ["MCV, whole blood"]
+            "788-0": ["RDW, whole blood"]
+            "785-6": ["MCH"]
+            "786-4": ["MCHC"]
+            "30385-9": ["RDW"]
+            "26515-7": ["Plt"]
+            "89579-7": ["hs-TnI, serum"]
+
+      - id: medication_name_drift
+        description: Replace medication display names with formulary/product aliases
+        target_tables:
+          - canonical_med_order
+          - canonical_med_admin
+        code_field: med_code
+        name_field: medication
+        alias_pools:
+          by_standard_code:
+            "308136": ["amlodipine 2.5 mg tab"]
+            "310798": ["HCTZ 25 mg tab"]
+            "314076": ["lisinopril 10 mg tab"]
+            "351109": ["budesonide 0.25 mg/mL inh susp"]
+            "351137": ["albuterol 0.21 mg/mL neb sol"]
+            "1998774": ["Qvar 40 mcg inhaler"]
+            "2001499": ["vitamin B12 5 mg/mL inj"]
+            "245314": ["albuterol 5 mg/mL neb sol"]
+            "310325": ["ferrous sulfate 325 mg tab"]
+            "630208": ["albuterol 0.83 mg/mL neb sol"]
+            "745752": ["ProAir HFA 90 mcg inhaler"]
+            "859088": ["Ventolin HFA 90 mcg inhaler"]
+            "860975": ["metformin ER 500 mg tab"]
+            "895996": ["Flovent 44 mcg inhaler"]
+            "896001": ["Flovent 110 mcg inhaler"]
+            "896209": ["fluticasone/salmeterol DPI 250/50"]
+
+      - id: generic_name_alias_substitution
+        description: Apply lightweight ingredient-style aliases to generic_name
+        code_field: med_code
+        generic_field: generic_name
+        alias_pools:
+          by_generic_name:
+            hydrochlorothiazide: ["HCTZ"]
+            cyanocobalamin: ["vitamin B12"]
+            ferrous sulfate: ["FeSO4"]
+            fluticasone/salmeterol: ["Fluticasone/Salmeterol"]
+
+      - id: local_lab_code_substitution
+        description: Replace canonical lab codes with site-style LIS identifiers
+        code_field: lab_code
+        source_code_system: LIS
+        code_templates:
+          chemistry:
+            - "CHEM-{number:03d}"
+            - "LIS{number:05d}"
+          hematology:
+            - "HEM-{number:03d}"
+            - "HEM_{number:04d}"
+          cardio:
+            - "CARD.{number:03d}"
+            - "CARD-{number:04d}"
+          endocrine:
+            - "ENDO-{number:03d}"
+            - "LABX{number:05d}"
+          score:
+            - "SCORE-{number:03d}"
+            - "CARD.{number:03d}"
+          general:
+            - "LIS{number:05d}"
+            - "SRC-{number:04d}"
+
+      - id: local_med_formulary_code_substitution
+        description: Replace canonical medication codes with formulary identifiers
+        target_tables:
+          - canonical_med_order
+          - canonical_med_admin
+        code_field: med_code
+        source_code_system: FORMULARY
+        code_templates:
+          oral:
+            - "FORM-{number:04d}"
+            - "RX-{number:05d}"
+          inhalation:
+            - "PHARM.{number:03d}"
+            - "RX-{number:05d}"
+          injectable:
+            - "MED-{number:04d}"
+            - "FORM-{number:04d}"
+          general:
+            - "FORM-{number:04d}"
+            - "RX-{number:05d}"
+
+  L4:
+    name: value_drift
+    description: >
+      Lab-only unit and numeric drift on top of the emitted L3 source contract.
+      No rows, tables, or columns are added or removed.
+    operators:
+      - id: lab_unit_alias_substitution
+        description: Replace reviewed units with equivalent source-side aliases
+        table_name: canonical_lab_result
+        code_field: lab_code
+        result_num_field: result_num
+        raw_field: result_value_raw
+        unit_field: unit
+        reference_range_field: reference_range_text
+        hard_blacklist_standard_codes: ["788-0", "88020-3", "88021-1"]
+        rules:
+          - rule_id: ferritin_ugL_to_ngmL
+            standard_codes: ["2276-4"]
+            expected_source_unit: "ug/L"
+            emitted_unit: "ng/mL"
+            transform_kind: unit_alias
+          - rule_id: ntprobnp_pgml_to_ngL
+            standard_codes: ["33762-6"]
+            expected_source_unit: "pg/mL"
+            emitted_unit: "ng/L"
+            transform_kind: unit_alias
+          - rule_id: troponin_pgml_to_ngL
+            standard_codes: ["89579-7"]
+            expected_source_unit: "pg/mL"
+            emitted_unit: "ng/L"
+            transform_kind: unit_alias
+          - rule_id: count_103uL_to_109L
+            standard_codes: ["6690-2", "777-3"]
+            expected_source_unit: "10*3/uL"
+            emitted_unit: "10^9/L"
+            transform_kind: unit_alias
+          - rule_id: rbc_106uL_to_1012L
+            standard_codes: ["789-8"]
+            expected_source_unit: "10*6/uL"
+            emitted_unit: "10^12/L"
+            transform_kind: unit_alias
+
+      - id: lab_scale_drift
+        description: Apply reviewed analyte-aware numeric scaling with paired unit change
+        table_name: canonical_lab_result
+        code_field: lab_code
+        result_num_field: result_num
+        raw_field: result_value_raw
+        unit_field: unit
+        reference_range_field: reference_range_text
+        hard_blacklist_standard_codes: ["788-0", "88020-3", "88021-1"]
+        formatting:
+          precision: 6
+          min_decimal_places: 1
+          trim_trailing_zeros: true
+          source_precision: 1
+          source_min_decimal_places: 1
+          source_trim_trailing_zeros: true
+          structured_decimal_mark: ","
+          raw_decimal_mark: "."
+          reference_range_separator: " - "
+        rules:
+          - rule_id: glucose_mgdl_to_mmoll
+            standard_codes: ["2339-0", "2345-7"]
+            expected_source_unit: "mg/dL"
+            emitted_unit: "mmol/L"
+            factor: 0.0554994394556615
+            offset: 0.0
+            transform_kind: scale
+          - rule_id: creatinine_mgdl_to_umoll
+            standard_codes: ["2160-0", "38483-4"]
+            expected_source_unit: "mg/dL"
+            emitted_unit: "umol/L"
+            factor: 88.4
+            offset: 0.0
+            transform_kind: scale
+          - rule_id: bun_mgdl_to_mmoll
+            standard_codes: ["3094-0", "6299-2"]
+            expected_source_unit: "mg/dL"
+            emitted_unit: "mmol/L"
+            factor: 0.3570
+            offset: 0.0
+            transform_kind: scale
+          - rule_id: calcium_mgdl_to_mmoll
+            standard_codes: ["17861-6", "49765-1"]
+            expected_source_unit: "mg/dL"
+            emitted_unit: "mmol/L"
+            factor: 0.2495
+            offset: 0.0
+            transform_kind: scale
+
+      - id: lab_numeric_plus_unit_raw_rendering
+        description: Render plain numeric raw values as '<number> <unit>'
+        table_name: canonical_lab_result
+        code_field: lab_code
+        raw_field: result_value_raw
+        unit_field: unit
+        eligible_rule_ids:
+          - ferritin_ugL_to_ngmL
+          - ntprobnp_pgml_to_ngL
+          - troponin_pgml_to_ngL
+          - count_103uL_to_109L
+          - rbc_106uL_to_1012L
+          - glucose_mgdl_to_mmoll
+          - creatinine_mgdl_to_umoll
+          - bun_mgdl_to_mmoll
+          - calcium_mgdl_to_mmoll
+        separator: " "
+        raw_style: plain_numeric
+
+      - id: lab_censored_numeric_raw_rendering
+        description: Render comparator raw values as '<comparator><number> <unit>'
+        table_name: canonical_lab_result
+        code_field: lab_code
+        raw_field: result_value_raw
+        unit_field: unit
+        eligible_rule_ids:
+          - ferritin_ugL_to_ngmL
+          - ntprobnp_pgml_to_ngL
+          - troponin_pgml_to_ngL
+          - count_103uL_to_109L
+          - rbc_106uL_to_1012L
+          - glucose_mgdl_to_mmoll
+          - creatinine_mgdl_to_umoll
+          - bun_mgdl_to_mmoll
+          - calcium_mgdl_to_mmoll
+        separator: " "
+        raw_style: comparator_numeric
+        exclude_zero_threshold: true
+
+  L5:
+    name: temporal_drift
+    description: >
+      Shared temporal noise on top of the emitted L4 source contract. Only
+      secondary timestamps are shifted or redacted; truth-driving timestamps
+      remain unchanged.
+    operators:
+      - id: secondary_timestamp_offset
+        description: Shift secondary timestamps with one fixed scenario-level offset per table
+        table_policies:
+          - table_name: canonical_lab_result
+            source_table: lab_result
+            record_id_field: lab_result_id
+            rule_id: measurement_result_reporting_lag
+            description: Shift result/report timestamps later than specimen collection time.
+            expression: result_datetime = result_datetime + interval 120 minutes
+            primary_date_field: collection_date
+            primary_time_field: collection_time
+            secondary_date_field: result_date
+            secondary_time_field: result_time
+            offset_minutes: 120
+            invariant_relation: secondary_on_or_after_primary
+            eligibility_policy: require_collection_and_result_split_timestamps
+            null_policy: preserve_existing_secondary_timestamp_when_missing
+            preserved_invariant: collection_datetime <= result_datetime
+          - table_name: canonical_med_order
+            source_table: med_order
+            record_id_field: med_order_id
+            rule_id: drug_order_entry_lag
+            description: Shift order-entry timestamps earlier than effective exposure start.
+            expression: order_datetime = order_datetime - interval 90 minutes
+            primary_date_field: start_date
+            primary_time_field: start_time
+            secondary_date_field: order_date
+            secondary_time_field: order_time
+            offset_minutes: -90
+            invariant_relation: secondary_on_or_before_primary
+            eligibility_policy: require_order_and_start_split_timestamps
+            null_policy: preserve_existing_secondary_timestamp_when_missing
+            preserved_invariant: order_datetime <= start_datetime
+
+      - id: secondary_time_redaction
+        description: Redact secondary time components while leaving dates intact
+        table_policies:
+          - table_name: canonical_lab_result
+            source_table: lab_result
+            record_id_field: lab_result_id
+            rule_id: measurement_result_time_partial
+            description: Redact result/report time while keeping result date and protected collection truth.
+            expression: result_time = null
+            primary_date_field: collection_date
+            primary_time_field: collection_time
+            secondary_date_field: result_date
+            secondary_time_field: result_time
+            eligibility_policy: require_collection_and_result_split_timestamps
+            null_policy: reuse_existing_table_sentinel_or_na
+            preserved_invariant: collection_datetime <= result_datetime
+          - table_name: canonical_med_order
+            source_table: med_order
+            record_id_field: med_order_id
+            rule_id: drug_order_time_partial
+            description: Redact order-entry time while keeping order date and protected exposure truth.
+            expression: order_time = null
+            primary_date_field: start_date
+            primary_time_field: start_time
+            secondary_date_field: order_date
+            secondary_time_field: order_time
+            eligibility_policy: require_order_and_start_split_timestamps
+            null_policy: reuse_existing_table_sentinel_or_na
+            preserved_invariant: order_datetime <= start_datetime

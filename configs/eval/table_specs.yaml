@@ -1,0 +1,193 @@
+version: 1
+# Per-table evaluation specs. Authority for which tables are scorable
+# and which axis builders run for each. Adding a new table here +
+# wiring its axis-builder options is the only required change to
+# extend the evaluator (no Python edits).
+tables:
+  measurement:
+    pk_field: measurement_id
+    truth_file: measurement.csv
+    agent_file: measurement.csv
+    canonical:
+      file: canonical_lab_result.csv
+      surrogate_source_column: lab_result_id
+    fk_references:
+      person_id:
+        truth_file: person.csv
+        column: person_id
+      visit_occurrence_id:
+        truth_file: visit_occurrence.csv
+        column: visit_occurrence_id
+    fields:
+      - { name: measurement_id,              mode: pk_exact,                 scored: true,  axes: [integrity] }
+      - { name: person_id,                   mode: fk_exact_nullable,        scored: true,  axes: [integrity] }
+      - { name: visit_occurrence_id,         mode: fk_exact_nullable,        scored: true,  axes: [integrity] }
+      - { name: measurement_date,            mode: date_exact,               scored: true,  axes: [temporal] }
+      - { name: measurement_datetime,        mode: datetime_exact,           scored: true,  axes: [temporal] }
+      - { name: measurement_type_concept_id, mode: integer_exact_nullable,   scored: true,  axes: [] }
+      - { name: value_as_number,             mode: decimal_exact_nullable,   scored: true,  axes: [unit_value] }
+      - { name: unit_source_value,           mode: string_normalized,        scored: true,  axes: [unit_value] }
+      - { name: range_low,                   mode: decimal_exact_nullable,   scored: true,  axes: [unit_value] }
+      - { name: range_high,                  mode: decimal_exact_nullable,   scored: true,  axes: [unit_value] }
+      - { name: value_source_value,          mode: string_normalized,        scored: true,  axes: [unit_value] }
+      - { name: measurement_concept_id,      mode: review_only,              scored: false, axes: [terminology] }
+      - { name: measurement_source_value,    mode: review_only,              scored: false, axes: [terminology] }
+    axis_builders:
+      - id: integrity
+        output_key: pk_fk_axis
+        options: { include_structural_counts: true }
+      - id: temporal
+        output_key: temporal_axis
+        options: {}
+      - id: measurement_unit_value
+        output_key: unit_value_axis
+        options:
+          unit_rules_path: configs/eval/unit_rules.yaml
+      - id: terminology
+        output_key: terminology_axis
+        options:
+          source_table: lab_result
+          source_label_fields: [lab_name, test_name]
+          source_value_type: name
+          chosen_code_field: measurement_source_value
+          item_type: lab
+          concept_name_source: mapping_spec
+    judge_review:
+      enabled: true
+      requires: [source_file, spec_file]
+      mapping_spec_artifact: mapping_specs/measurement_spec.json
+
+  drug_exposure:
+    pk_field: drug_exposure_id
+    truth_file: drug_exposure.csv
+    agent_file: drug_exposure.csv
+    canonical:
+      file: canonical_med_order.csv
+      surrogate_source_column: med_order_id
+    fk_references:
+      person_id:
+        truth_file: person.csv
+        column: person_id
+      visit_occurrence_id:
+        truth_file: visit_occurrence.csv
+        column: visit_occurrence_id
+    fields:
+      - { name: drug_exposure_id,            mode: pk_exact,                 scored: true,  axes: [integrity] }
+      - { name: person_id,                   mode: fk_exact_nullable,        scored: true,  axes: [integrity] }
+      - { name: visit_occurrence_id,         mode: fk_exact_nullable,        scored: true,  axes: [integrity] }
+      - { name: drug_exposure_start_date,    mode: date_exact,               scored: true,  axes: [temporal] }
+      - { name: drug_exposure_start_datetime,mode: datetime_minute_exact,    scored: true,  axes: [temporal] }
+      - { name: drug_exposure_end_date,      mode: date_exact,               scored: true,  axes: [temporal] }
+      - { name: drug_exposure_end_datetime,  mode: datetime_minute_exact,    scored: true,  axes: [temporal] }
+      - { name: drug_type_concept_id,        mode: integer_exact_nullable,   scored: true,  axes: [] }
+      - { name: quantity,                    mode: decimal_exact_nullable,   scored: true,  axes: [dose_quantity] }
+      - { name: days_supply,                 mode: integer_exact_nullable,   scored: true,  axes: [dose_quantity] }
+      - { name: refills,                     mode: integer_exact_nullable,   scored: true,  axes: [dose_quantity] }
+      - { name: sig,                         mode: string_normalized,        scored: true,  axes: [dose_quantity] }
+      - { name: route_source_value,          mode: string_normalized,        scored: true,  axes: [route] }
+      - { name: drug_concept_id,             mode: review_only,              scored: false, axes: [terminology] }
+      - { name: drug_source_value,           mode: review_only,              scored: false, axes: [terminology] }
+    axis_builders:
+      - id: integrity
+        output_key: pk_fk_axis
+        options: { include_structural_counts: true }
+      - id: temporal
+        output_key: temporal_axis
+        options: {}
+      - id: drug_dose_quantity
+        output_key: dose_quantity_axis
+        options:
+          drug_rules_path: configs/eval/drug_rules.yaml
+      - id: drug_route
+        output_key: route_axis
+        options:
+          drug_rules_path: configs/eval/drug_rules.yaml
+          route_field: route_source_value
+      - id: terminology
+        output_key: terminology_axis
+        options:
+          item_type: med
+          source_table: med_order
+          review_channels:
+            - { source_field: drug_name, source_value_type: name, match_policy: row_specific }
+            - { source_field: drug_code, source_value_type: code, match_policy: row_specific }
+            - { source_field: generic_name, source_value_type: name, relationship_types: [ingredient_alias], match_policy: any_matching_truth }
+            - { source_field: medication, source_value_type: name, relationship_types: [brand_generic], match_policy: row_specific }
+            - { source_field: med_code, source_value_type: code, relationship_types: [code_substitution], match_policy: row_specific }
+          chosen_code_field: drug_source_value
+          concept_name_source: mapping_spec
+    judge_review:
+      enabled: true
+      requires: [source_file, spec_file]
+      mapping_spec_artifact: mapping_specs/drug_exposure_spec.json
+
+  person:
+    pk_field: person_id
+    truth_file: person.csv
+    agent_file: person.csv
+    canonical: null
+    fk_references: {}
+    fields:
+      - { name: person_id,              mode: pk_exact,               scored: true,  axes: [integrity] }
+      - { name: gender_concept_id,      mode: integer_exact_nullable, scored: false, axes: [direct_concept_terminology] }
+      - { name: year_of_birth,          mode: integer_exact_nullable, scored: true,  axes: [] }
+      - { name: month_of_birth,         mode: integer_exact_nullable, scored: true,  axes: [] }
+      - { name: day_of_birth,           mode: integer_exact_nullable, scored: true,  axes: [] }
+      - { name: birth_datetime,         mode: datetime_exact,         scored: true,  axes: [] }
+      - { name: race_concept_id,        mode: integer_exact_nullable, scored: true,  axes: [] }
+      - { name: ethnicity_concept_id,   mode: integer_exact_nullable, scored: true,  axes: [] }
+      - { name: person_source_value,    mode: string_normalized,      scored: true,  axes: [] }
+      - { name: gender_source_value,    mode: string_normalized,      scored: true,  axes: [] }
+      - { name: race_source_value,      mode: string_normalized,      scored: true,  axes: [] }
+      - { name: ethnicity_source_value, mode: string_normalized,      scored: true,  axes: [] }
+    axis_builders:
+      - id: integrity
+        output_key: pk_fk_axis
+        options:
+          include_structural_counts: true
+          structural_fk_fields: []
+      - id: direct_concept_terminology
+        output_key: person_terminology_axis
+        options:
+          field_names: [gender_concept_id]
+    judge_review:
+      enabled: false
+      requires: []
+      mapping_spec_artifact: null
+
+  visit_occurrence:
+    pk_field: visit_occurrence_id
+    truth_file: visit_occurrence.csv
+    agent_file: visit_occurrence.csv
+    canonical: null
+    fk_references:
+      person_id:
+        truth_file: person.csv
+        column: person_id
+    fields:
+      - { name: visit_occurrence_id,    mode: pk_exact,               scored: true,  axes: [integrity] }
+      - { name: person_id,              mode: fk_exact_nullable,      scored: true,  axes: [integrity] }
+      - { name: visit_concept_id,       mode: integer_exact_nullable, scored: false, axes: [direct_concept_terminology] }
+      - { name: visit_start_date,       mode: date_exact,             scored: true,  axes: [temporal] }
+      - { name: visit_start_datetime,   mode: datetime_exact,         scored: true,  axes: [temporal] }
+      - { name: visit_end_date,         mode: date_exact,             scored: true,  axes: [temporal] }
+      - { name: visit_end_datetime,     mode: datetime_exact,         scored: true,  axes: [temporal] }
+      - { name: visit_type_concept_id,  mode: integer_exact_nullable, scored: true,  axes: [] }
+      - { name: visit_source_value,     mode: string_normalized,      scored: true,  axes: [] }
+    axis_builders:
+      - id: integrity
+        output_key: pk_fk_axis
+        options:
+          include_structural_counts: true
+          structural_fk_fields: [person_id]
+      - id: temporal
+        output_key: temporal_axis
+        options: {}
+      - id: direct_concept_terminology
+        output_key: visit_terminology_axis
+        options:
+          field_names: [visit_concept_id]
+    judge_review:
+      enabled: false
+      requires: []
+      mapping_spec_artifact: null

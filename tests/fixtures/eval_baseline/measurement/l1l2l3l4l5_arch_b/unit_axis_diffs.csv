@@ -1,0 +1,1064 @@
+pk,standard_code,field,truth_value,agent_value,outcome,rule_id,transform_kind,note
+14,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+14,6690-2,value_source_value,9.3,9.3 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+16,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+16,777-3,value_source_value,283.7,283.7 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+21,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+21,789-8,value_source_value,5.2,5.2 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+42,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+42,6690-2,value_source_value,10.4,10.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+44,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+44,777-3,value_source_value,444.8,444.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+49,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+49,789-8,value_source_value,4.0,4.0 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+61,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+61,6690-2,value_source_value,8.9,8.9 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+63,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+63,777-3,value_source_value,<418.4,<418.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+68,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+68,789-8,value_source_value,5.1,5.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+77,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+77,2339-0,value_as_number,65.5,3.635213,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+77,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+77,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+77,2339-0,value_source_value,65.5,3.635213 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+79,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+79,38483-4,value_as_number,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+79,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+79,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+79,38483-4,value_source_value,0.7,61.88 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+80,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+80,49765-1,value_as_number,9.3,2.32035,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+80,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+80,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+80,49765-1,value_source_value,9.3,2.32035 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+82,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+82,6299-2,value_as_number,7.2,2.5704,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+82,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+82,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+82,6299-2,value_source_value,7.2,2.5704 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+85,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+85,17861-6,value_as_number,8.6,2.1457,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+85,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+85,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+85,17861-6,value_source_value,8.6,2.1457 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+94,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+94,2160-0,value_as_number,0.9,79.56,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+94,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+94,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+94,2160-0,value_source_value,0.9,79.56 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+95,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+95,2276-4,value_source_value,134.3,134.3 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+96,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+96,2345-7,value_as_number,83.5,4.634203,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+96,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+96,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+96,2345-7,value_source_value,83.5,4.634203 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+104,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+104,3094-0,value_as_number,12.5,4.4625,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+104,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+104,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+104,3094-0,value_source_value,12.5,4.4625 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+105,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+105,33762-6,value_source_value,678.1,678.1 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+109,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+109,6690-2,value_source_value,10.6,10.6 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+112,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+112,777-3,value_source_value,372.1,372.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+117,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+117,789-8,value_source_value,4.0,4.0 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+118,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+118,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+124,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+124,2339-0,value_as_number,98.1,5.444495,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+124,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+124,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+124,2339-0,value_source_value,98.1,5.444495 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+126,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+126,38483-4,value_as_number,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+126,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+126,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+126,38483-4,value_source_value,0.7,61.88 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+127,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+127,49765-1,value_as_number,10.0,2.495,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+127,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+127,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+127,49765-1,value_source_value,10.0,2.495 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+129,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+129,6299-2,value_as_number,14.0,4.998,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+129,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+129,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+129,6299-2,value_source_value,14.0,4.998 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+137,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+137,6690-2,value_source_value,6.3,6.3 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+139,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+139,777-3,value_source_value,319.4,319.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+144,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+144,789-8,value_source_value,4.9,4.9 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+165,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+165,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+165,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+165,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+165,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+174,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+174,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+174,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+174,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+174,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+175,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+175,2276-4,value_source_value,31.8,31.8 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+176,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+176,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+176,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+176,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+176,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+184,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+184,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+184,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+184,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+184,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+185,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+185,33762-6,value_source_value,963.2,963.2 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+189,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+189,6690-2,value_source_value,9.8,9.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+192,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+192,777-3,value_source_value,429.4,429.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+197,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+197,789-8,value_source_value,4.2,4.2 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+198,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+202,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+202,17861-6,value_as_number,9.4,2.3453,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+202,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+202,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+202,17861-6,value_source_value,9.4,2.3453 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+211,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+211,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+211,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+211,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+211,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+212,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+212,2276-4,value_source_value,121.3,121.3 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+213,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+213,2345-7,value_as_number,89.6,4.97275,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+213,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+213,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+213,2345-7,value_source_value,89.6,4.97275 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+221,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+221,3094-0,value_as_number,11.9,4.2483,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+221,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+221,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+221,3094-0,value_source_value,11.9,4.2483 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+222,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+222,33762-6,value_source_value,534.1,534.1 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+226,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+226,6690-2,value_source_value,5.5,5.5 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+229,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+229,777-3,value_source_value,245.3,245.3 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+234,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+234,789-8,value_source_value,4.2,4.2 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+235,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+235,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+240,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+240,17861-6,value_as_number,9.0,2.2455,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+240,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+240,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+240,17861-6,value_source_value,9.0,2.2455 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+249,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+249,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+249,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+249,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+249,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+250,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+250,2276-4,value_source_value,33.8,33.8 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+251,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+251,2345-7,value_as_number,85.0,4.717452,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+251,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+251,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+251,2345-7,value_source_value,85.0,4.717452 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+259,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+259,3094-0,value_as_number,10.5,3.7485,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+259,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+259,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+259,3094-0,value_source_value,10.5,3.7485 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+260,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+260,33762-6,value_source_value,1880.5,1880.5 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+264,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+264,6690-2,value_source_value,8.5,8.5 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+267,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+267,777-3,value_source_value,350.1,350.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+272,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+272,789-8,value_source_value,5.7,5.7 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+273,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+273,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+276,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+276,17861-6,value_as_number,8.9,2.22055,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+276,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+276,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+276,17861-6,value_source_value,8.9,2.22055 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+285,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+285,2160-0,value_as_number,1.4,123.76,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+285,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+285,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+285,2160-0,value_source_value,1.4,123.76 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+286,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+286,2276-4,value_source_value,91.7,91.7 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+287,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+287,2345-7,value_as_number,64.1,3.557514,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+287,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+287,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+287,2345-7,value_source_value,64.1,3.557514 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+295,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+295,3094-0,value_as_number,16.4,5.8548,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+295,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+295,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+295,3094-0,value_source_value,16.4,5.8548 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+296,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+296,33762-6,value_source_value,1105.2,1105.2 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+300,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+300,6690-2,value_source_value,6.6,6.6 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+303,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+303,777-3,value_source_value,167.2,167.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+308,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+308,789-8,value_source_value,5.2,5.2 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+309,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+309,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+312,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+312,17861-6,value_as_number,8.9,2.22055,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+312,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+312,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+312,17861-6,value_source_value,8.9,2.22055 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+321,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+321,2160-0,value_as_number,1.4,123.76,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+321,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+321,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+321,2160-0,value_source_value,1.4,123.76 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+322,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+322,2276-4,value_source_value,140.8,140.8 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+323,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+323,2345-7,value_as_number,64.1,3.557514,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+323,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+323,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+323,2345-7,value_source_value,64.1,3.557514 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+331,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+331,3094-0,value_as_number,16.4,5.8548,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+331,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+331,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+331,3094-0,value_source_value,16.4,5.8548 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+332,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+332,33762-6,value_source_value,1144.6,1144.6 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+336,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+336,6690-2,value_source_value,8.5,8.5 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+339,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+339,777-3,value_source_value,319.2,319.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+344,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+344,789-8,value_source_value,5.2,5.2 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+345,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+345,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+349,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+349,2339-0,value_as_number,78.7,4.367806,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+349,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+349,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+349,2339-0,value_source_value,78.7,4.367806 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+351,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+351,38483-4,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+351,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+351,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+351,38483-4,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+352,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+352,49765-1,value_as_number,9.0,2.2455,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+352,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+352,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+352,49765-1,value_source_value,9.0,2.2455 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+354,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+354,6299-2,value_as_number,7.8,2.7846,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+354,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+354,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+354,6299-2,value_source_value,7.8,2.7846 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+358,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+358,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+358,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+358,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+358,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+367,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+367,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+367,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+367,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+367,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+368,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+368,2276-4,value_source_value,49.2,49.2 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+369,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+369,2345-7,value_as_number,99.5,5.522194,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+369,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+369,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+369,2345-7,value_source_value,99.5,5.522194 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+377,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+377,3094-0,value_as_number,8.0,2.856,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+377,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+377,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+377,3094-0,value_source_value,8.0,2.856 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+378,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+378,33762-6,value_source_value,<703.8,<703.8 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+382,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+382,6690-2,value_source_value,7.8,7.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+385,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+385,777-3,value_source_value,323.0,323.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+390,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+390,789-8,value_source_value,5.1,5.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+391,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+391,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+395,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+395,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+395,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+395,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+395,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+404,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+404,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+404,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+404,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+404,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+405,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+405,2276-4,value_source_value,68.6,68.6 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+406,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+406,2345-7,value_as_number,99.5,5.522194,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+406,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+406,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+406,2345-7,value_source_value,99.5,5.522194 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+414,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+414,3094-0,value_as_number,8.0,2.856,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+414,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+414,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+414,3094-0,value_source_value,8.0,2.856 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+415,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+415,33762-6,value_source_value,1660.9,1660.9 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+419,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+419,6690-2,value_source_value,9.1,9.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+422,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+422,777-3,value_source_value,232.4,232.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+427,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+427,789-8,value_source_value,5.1,5.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+428,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+428,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+431,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+431,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+431,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+431,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+431,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+440,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+440,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+440,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+440,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+440,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+441,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+441,2276-4,value_source_value,81.3,81.3 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+442,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+442,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+442,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+442,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+442,2345-7,value_source_value,65.6,3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+450,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+450,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+450,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+450,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+450,3094-0,value_source_value,19.3,6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+451,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+451,33762-6,value_source_value,1607.3,1607.3 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+455,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+455,6690-2,value_source_value,3.9,3.9 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+458,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+458,777-3,value_source_value,217.9,217.9 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+463,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+463,789-8,value_source_value,5.0,5.0 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+464,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+464,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+467,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+467,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+467,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+467,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+467,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+476,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+476,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+476,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+476,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+476,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+477,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+477,2276-4,value_source_value,47.3,47.3 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+478,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+478,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+478,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+478,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+478,2345-7,value_source_value,65.6,3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+486,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+486,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+486,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+486,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+486,3094-0,value_source_value,19.3,6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+487,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+487,33762-6,value_source_value,1317.2,1317.2 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+491,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+491,6690-2,value_source_value,6.1,6.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+494,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+494,777-3,value_source_value,373.2,373.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+499,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+499,789-8,value_source_value,4.1,4.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+500,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+500,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+503,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+503,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+503,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+503,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+503,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+512,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+512,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+512,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+512,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+512,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+513,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+513,2276-4,value_source_value,58.0,58.0 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+514,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+514,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+514,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+514,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+514,2345-7,value_source_value,65.6,3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+522,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+522,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+522,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+522,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+522,3094-0,value_source_value,19.3,6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+523,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+523,33762-6,value_source_value,<1440.3,<1440.3 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+527,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+527,6690-2,value_source_value,7.1,7.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+530,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+530,777-3,value_source_value,216.8,216.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+535,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+535,789-8,value_source_value,5.4,5.4 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+536,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+536,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+539,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+539,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+539,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+539,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+539,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+548,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+548,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+548,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+548,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+548,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+549,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+549,2276-4,value_source_value,107.2,107.2 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+550,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+550,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+550,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+550,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+550,2345-7,value_source_value,65.6,3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+558,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+558,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+558,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+558,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+558,3094-0,value_source_value,19.3,6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+559,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+559,33762-6,value_source_value,482.5,482.5 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+563,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+563,6690-2,value_source_value,>9.1,>9.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+566,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+566,777-3,value_source_value,<268.5,<268.5 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+571,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+571,789-8,value_source_value,<4.5,<4.5 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+572,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+572,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+575,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+575,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+575,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+575,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+575,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+584,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+584,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+584,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+584,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+584,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+585,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+585,2276-4,value_source_value,123.5,123.5 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+586,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+586,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+586,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+586,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+586,2345-7,value_source_value,65.6,3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+594,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+594,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+594,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+594,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+594,3094-0,value_source_value,19.3,6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+595,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+595,33762-6,value_source_value,950.8,950.8 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+599,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+599,6690-2,value_source_value,8.0,8.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+602,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+602,777-3,value_source_value,357.1,357.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+607,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+607,789-8,value_source_value,5.5,5.5 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+608,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+611,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+611,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+611,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+611,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+611,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+620,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+620,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+620,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+620,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+620,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+621,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+621,2276-4,value_source_value,89.2,89.2 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+622,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+622,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+622,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+622,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+622,2345-7,value_source_value,65.6,3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+630,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+630,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+630,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+630,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+630,3094-0,value_source_value,19.3,6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+631,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+631,33762-6,value_source_value,<696.9,<696.9 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+635,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+635,6690-2,value_source_value,5.2,5.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+638,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+638,777-3,value_source_value,318.4,318.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+643,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+643,789-8,value_source_value,3.9,3.9 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+644,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+647,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+647,17861-6,value_as_number,9.9,2.47005,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+647,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+647,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+647,17861-6,value_source_value,9.9,2.47005 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+656,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+656,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+656,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+656,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+656,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+657,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+657,2276-4,value_source_value,149.2,149.2 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+658,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+658,2345-7,value_as_number,79.6,4.417755,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+658,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+658,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+658,2345-7,value_source_value,79.6,4.417755 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+666,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+666,3094-0,value_as_number,17.2,6.1404,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+666,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+666,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+666,3094-0,value_source_value,17.2,6.1404 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+667,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+667,33762-6,value_source_value,1121.6,1121.6 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+671,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+671,6690-2,value_source_value,4.4,4.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+674,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+674,777-3,value_source_value,437.1,437.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+679,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+679,789-8,value_source_value,5.1,5.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+680,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+680,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+685,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+685,2339-0,value_as_number,74.5,4.134708,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+685,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+685,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+685,2339-0,value_source_value,74.5,4.134708 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+687,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+687,38483-4,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+687,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+687,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+687,38483-4,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+688,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+688,49765-1,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+688,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+688,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+688,49765-1,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+690,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+690,6299-2,value_as_number,17.4,6.2118,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+690,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+690,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+690,6299-2,value_source_value,17.4,6.2118 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+694,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+694,2339-0,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+694,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+694,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+694,2339-0,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+696,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+696,38483-4,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+696,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+696,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+696,38483-4,value_source_value,<1.1,<97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+697,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+697,49765-1,value_as_number,8.9,2.22055,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+697,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+697,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+697,49765-1,value_source_value,8.9,2.22055 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+699,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+699,6299-2,value_as_number,9.4,3.3558,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+699,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+699,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+699,6299-2,value_source_value,9.4,3.3558 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+702,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+702,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+702,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+702,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+702,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+711,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+711,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+711,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+711,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+711,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+712,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+712,2276-4,value_source_value,69.7,69.7 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+713,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+713,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+713,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+713,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+713,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+721,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+721,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+721,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+721,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+721,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+722,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+722,33762-6,value_source_value,1380.6,1380.6 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+726,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+726,6690-2,value_source_value,9.1,9.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+729,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+729,777-3,value_source_value,209.7,209.7 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+734,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+734,789-8,value_source_value,3.9,3.9 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+735,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+735,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+738,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+738,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+738,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+738,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+738,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+747,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+747,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+747,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+747,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+747,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+748,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+748,2276-4,value_source_value,54.2,54.2 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+749,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+749,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+749,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+749,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+749,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+757,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+757,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+757,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+757,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+757,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+758,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+758,33762-6,value_source_value,<886.0,<886.0 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+762,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+762,6690-2,value_source_value,6.8,6.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+765,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+765,777-3,value_source_value,316.8,316.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+770,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+770,789-8,value_source_value,5.1,5.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+771,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+771,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+774,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+774,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+774,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+774,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+774,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+783,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+783,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+783,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+783,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+783,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+784,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+784,2276-4,value_source_value,115.1,115.1 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+785,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+785,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+785,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+785,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+785,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+793,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+793,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+793,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+793,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+793,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+794,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+794,33762-6,value_source_value,1824.2,1824.2 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+798,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+798,6690-2,value_source_value,7.0,7.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+801,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+801,777-3,value_source_value,283.9,283.9 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+806,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+806,789-8,value_source_value,4.1,4.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+807,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+807,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+810,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+810,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+810,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+810,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+810,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+819,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+819,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+819,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+819,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+819,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+820,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+820,2276-4,value_source_value,74.8,74.8 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+821,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+821,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+821,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+821,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+821,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+829,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+829,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+829,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+829,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+829,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+830,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+830,33762-6,value_source_value,798.2,798.2 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+834,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+834,6690-2,value_source_value,8.2,8.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+837,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+837,777-3,value_source_value,>233.2,>233.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+842,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+842,789-8,value_source_value,5.1,5.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+843,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+843,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+846,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+846,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+846,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+846,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+846,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+855,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+855,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+855,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+855,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+855,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+856,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+856,2276-4,value_source_value,149.7,149.7 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+857,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+857,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+857,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+857,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+857,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+865,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+865,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+865,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+865,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+865,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+866,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+866,33762-6,value_source_value,1804.5,1804.5 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+870,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+870,6690-2,value_source_value,3.6,3.6 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+873,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+873,777-3,value_source_value,252.4,252.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+878,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+878,789-8,value_source_value,3.9,3.9 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+879,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+879,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+882,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+882,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+882,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+882,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+882,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+891,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+891,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+891,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+891,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+891,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+892,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+892,2276-4,value_source_value,>73.7,>73.7 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+893,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+893,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+893,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+893,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+893,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+901,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+901,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+901,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+901,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+901,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+902,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+902,33762-6,value_source_value,1248.7,1248.7 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+906,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+906,6690-2,value_source_value,7.3,7.3 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+909,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+909,777-3,value_source_value,407.7,407.7 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+914,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+914,789-8,value_source_value,4.0,4.0 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+915,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+915,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+918,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+918,17861-6,value_as_number,9.1,2.27045,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+918,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+918,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+918,17861-6,value_source_value,9.1,2.27045 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+927,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+927,2160-0,value_as_number,1.2,106.08,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+927,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+927,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+927,2160-0,value_source_value,1.2,106.08 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+928,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+928,2276-4,value_source_value,40.7,40.7 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+929,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+929,2345-7,value_as_number,86.7,4.811801,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+929,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+929,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+929,2345-7,value_source_value,86.7,4.811801 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+937,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+937,3094-0,value_as_number,13.9,4.9623,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+937,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+937,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+937,3094-0,value_source_value,13.9,4.9623 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+938,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+938,33762-6,value_source_value,1330.0,1330.0 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+942,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+942,6690-2,value_source_value,<9.0,<9.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+945,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+945,777-3,value_source_value,313.0,313.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+950,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+950,789-8,value_source_value,4.6,4.6 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+951,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+951,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+954,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+954,17861-6,value_as_number,8.9,2.22055,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+954,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+954,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+954,17861-6,value_source_value,8.9,2.22055 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+963,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+963,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+963,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+963,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+963,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+964,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+964,2276-4,value_source_value,126.9,126.9 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+965,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+965,2345-7,value_as_number,79.6,4.417755,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+965,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+965,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+965,2345-7,value_source_value,79.6,4.417755 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+973,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+973,3094-0,value_as_number,17.8,6.3546,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+973,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+973,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+973,3094-0,value_source_value,17.8,6.3546 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+974,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+974,33762-6,value_source_value,346.9,346.9 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+978,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+978,6690-2,value_source_value,7.8,7.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+981,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+981,777-3,value_source_value,177.0,177.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+986,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+986,789-8,value_source_value,4.1,4.1 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+987,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+987,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+990,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+990,17861-6,value_as_number,9.0,2.2455,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+990,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+990,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+990,17861-6,value_source_value,9.0,2.2455 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+999,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+999,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+999,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+999,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+999,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1000,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+1000,2276-4,value_source_value,96.1,96.1 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1001,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1001,2345-7,value_as_number,85.0,4.717452,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1001,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1001,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1001,2345-7,value_source_value,85.0,4.717452 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1009,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1009,3094-0,value_as_number,10.5,3.7485,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1009,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1009,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1009,3094-0,value_source_value,10.5,3.7485 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1010,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1010,33762-6,value_source_value,1402.5,1402.5 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1014,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1014,6690-2,value_source_value,5.4,5.4 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1017,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1017,777-3,value_source_value,433.1,433.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1022,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+1022,789-8,value_source_value,5.6,5.6 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1023,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1023,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1026,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1026,17861-6,value_as_number,9.5,2.37025,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1026,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1026,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1026,17861-6,value_source_value,9.5,2.37025 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1035,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+1035,2160-0,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1035,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1035,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1035,2160-0,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1036,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+1036,2276-4,value_source_value,119.0,119.0 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1037,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1037,2345-7,value_as_number,65.6,3.640763,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1037,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1037,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1037,2345-7,value_source_value,<65.6,<3.640763 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1045,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1045,3094-0,value_as_number,19.3,6.8901,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1045,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1045,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1045,3094-0,value_source_value,<19.3,<6.8901 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1046,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1046,33762-6,value_source_value,1344.6,1344.6 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1050,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1050,6690-2,value_source_value,4.1,4.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1053,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1053,777-3,value_source_value,322.0,322.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1058,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+1058,789-8,value_source_value,4.8,4.8 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1059,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1059,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1064,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1064,17861-6,value_as_number,9.3,2.32035,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1064,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1064,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1064,17861-6,value_source_value,9.3,2.32035 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1073,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+1073,2160-0,value_as_number,0.9,79.56,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1073,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1073,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1073,2160-0,value_source_value,0.9,79.56 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1074,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+1074,2276-4,value_source_value,54.2,54.2 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1075,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1075,2345-7,value_as_number,67.5,3.746212,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1075,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1075,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1075,2345-7,value_source_value,67.5,3.746212 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1083,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1083,3094-0,value_as_number,9.4,3.3558,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1083,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1083,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1083,3094-0,value_source_value,9.4,3.3558 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1084,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1084,33762-6,value_source_value,456.7,456.7 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1088,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1088,6690-2,value_source_value,9.0,9.0 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1091,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1091,777-3,value_source_value,374.3,374.3 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1096,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+1096,789-8,value_source_value,5.7,5.7 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1097,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1097,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1104,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1104,2339-0,value_as_number,96.1,5.333496,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1104,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1104,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1104,2339-0,value_source_value,96.1,5.333496 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1106,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+1106,38483-4,value_as_number,0.9,79.56,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1106,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1106,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1106,38483-4,value_source_value,0.9,79.56 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1107,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1107,49765-1,value_as_number,8.9,2.22055,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1107,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1107,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1107,49765-1,value_source_value,8.9,2.22055 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1109,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1109,6299-2,value_as_number,18.6,6.6402,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1109,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1109,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1109,6299-2,value_source_value,18.6,6.6402 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1113,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1113,17861-6,value_as_number,10.0,2.495,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1113,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1113,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1113,17861-6,value_source_value,10.0,2.495 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1122,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+1122,2160-0,value_as_number,1.0,88.4,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1122,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1122,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1122,2160-0,value_source_value,1.0,88.4 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1123,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+1123,2276-4,value_source_value,106.7,106.7 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1124,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1124,2345-7,value_as_number,79.9,4.434405,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1124,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1124,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1124,2345-7,value_source_value,79.9,4.434405 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1132,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1132,3094-0,value_as_number,12.0,4.284,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1132,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1132,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1132,3094-0,value_source_value,12.0,4.284 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1133,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1133,33762-6,value_source_value,259.8,259.8 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1137,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1137,6690-2,value_source_value,6.1,6.1 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1140,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1140,777-3,value_source_value,243.8,243.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1145,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+1145,789-8,value_source_value,5.3,5.3 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1146,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1146,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1152,17861-6,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1152,17861-6,value_as_number,9.3,2.32035,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1152,17861-6,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1152,17861-6,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1152,17861-6,value_source_value,9.3,2.32035 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1161,2160-0,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+1161,2160-0,value_as_number,0.9,79.56,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1161,2160-0,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1161,2160-0,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1161,2160-0,value_source_value,0.9,79.56 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1162,2276-4,unit_source_value,ug/L,ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Reviewed unit pair is semantically equivalent.
+1162,2276-4,value_source_value,74.0,74.0 ng/mL,semantic_equivalent,ferritin_ugL_to_ngmL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1163,2345-7,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1163,2345-7,value_as_number,67.5,3.746212,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1163,2345-7,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1163,2345-7,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1163,2345-7,value_source_value,67.5,3.746212 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1171,3094-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1171,3094-0,value_as_number,9.4,3.3558,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1171,3094-0,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1171,3094-0,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1171,3094-0,value_source_value,9.4,3.3558 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1172,33762-6,unit_source_value,pg/mL,ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1172,33762-6,value_source_value,577.6,577.6 ng/L,semantic_equivalent,ntprobnp_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1176,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1176,6690-2,value_source_value,8.2,8.2 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1179,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1179,777-3,value_source_value,352.8,352.8 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1184,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+1184,789-8,value_source_value,5.3,5.3 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1185,89579-7,unit_source_value,pg/mL,ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Reviewed unit pair is semantically equivalent.
+1185,89579-7,value_source_value,0.0,0.0 ng/L,semantic_equivalent,troponin_pgml_to_ngL,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1190,2339-0,unit_source_value,mg/dL,mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1190,2339-0,value_as_number,88.3,4.900601,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1190,2339-0,range_low,70.0,3.884961,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1190,2339-0,range_high,100.0,5.549944,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1190,2339-0,value_source_value,88.3,4.900601 mmol/L,semantic_equivalent,glucose_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1192,38483-4,unit_source_value,mg/dL,umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Reviewed unit pair is semantically equivalent.
+1192,38483-4,value_as_number,1.1,97.24,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1192,38483-4,range_low,0.7,61.88,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1192,38483-4,range_high,1.3,114.92,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1192,38483-4,value_source_value,1.1,97.24 umol/L,semantic_equivalent,creatinine_mgdl_to_umoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1193,49765-1,unit_source_value,mg/dL,mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1193,49765-1,value_as_number,9.4,2.3453,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1193,49765-1,range_low,8.5,2.12075,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1193,49765-1,range_high,10.5,2.61975,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1193,49765-1,value_source_value,9.4,2.3453 mmol/L,semantic_equivalent,calcium_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1195,6299-2,unit_source_value,mg/dL,mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Reviewed unit pair is semantically equivalent.
+1195,6299-2,value_as_number,19.0,6.783,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1195,6299-2,range_low,7.0,2.499,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1195,6299-2,range_high,20.0,7.14,semantic_equivalent,bun_mgdl_to_mmoll,scale,Numeric value is consistent with the reviewed unit conversion.
+1195,6299-2,value_source_value,19.0,6.783 mmol/L,semantic_equivalent,bun_mgdl_to_mmoll,scale,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1206,6690-2,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1206,6690-2,value_source_value,7.5,7.5 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1208,777-3,unit_source_value,10*3/uL,10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Reviewed unit pair is semantically equivalent.
+1208,777-3,value_source_value,403.7,403.7 10^9/L,semantic_equivalent,count_103uL_to_109L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.
+1213,789-8,unit_source_value,10*6/uL,10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Reviewed unit pair is semantically equivalent.
+1213,789-8,value_source_value,5.2,5.2 10^12/L,semantic_equivalent,rbc_106uL_to_1012L,unit_alias,Raw value rendering preserves comparator and numeric meaning under the reviewed unit semantics.

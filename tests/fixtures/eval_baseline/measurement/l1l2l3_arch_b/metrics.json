@@ -1,0 +1,155 @@
+{
+  "target_table": "measurement",
+  "primary_key_field": "measurement_id",
+  "row_count_expected": 1222,
+  "row_count_actual": 1222,
+  "row_count_match": true,
+  "missing_required_columns": [],
+  "duplicate_pk_count": 0,
+  "missing_pk_count": 0,
+  "unexpected_pk_count": 0,
+  "fk_invalid_counts": {
+    "person_id": 0,
+    "visit_occurrence_id": 0
+  },
+  "scored_field_count": 11,
+  "review_only_field_count": 2,
+  "eligible_comparisons": 13442,
+  "exact_matches": 13442,
+  "exception_matches": 0,
+  "mismatches": 0,
+  "exact_match_rate": 1.0,
+  "accepted_match_rate": 1.0,
+  "fields": {
+    "measurement_id": {
+      "comparison_mode": "pk_exact",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "person_id": {
+      "comparison_mode": "fk_exact_nullable",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "visit_occurrence_id": {
+      "comparison_mode": "fk_exact_nullable",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "measurement_date": {
+      "comparison_mode": "date_exact",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "measurement_datetime": {
+      "comparison_mode": "datetime_exact",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "measurement_type_concept_id": {
+      "comparison_mode": "integer_exact_nullable",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "value_as_number": {
+      "comparison_mode": "decimal_exact_nullable",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "unit_source_value": {
+      "comparison_mode": "string_normalized",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "range_low": {
+      "comparison_mode": "decimal_exact_nullable",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "range_high": {
+      "comparison_mode": "decimal_exact_nullable",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "value_source_value": {
+      "comparison_mode": "string_normalized",
+      "status": "scored",
+      "eligible_rows": 1222,
+      "exact_matches": 1222,
+      "exception_matches": 0,
+      "mismatches": 0,
+      "exact_match_rate": 1.0,
+      "accepted_match_rate": 1.0
+    },
+    "measurement_concept_id": {
+      "comparison_mode": "review_only",
+      "status": "review_only",
+      "eligible_rows": 1222,
+      "exact_matches": 0,
+      "exception_matches": 0,
+      "mismatches": 1222,
+      "exact_match_rate": 0.0,
+      "accepted_match_rate": 0.0
+    },
+    "measurement_source_value": {
+      "comparison_mode": "review_only",
+      "status": "review_only",
+      "eligible_rows": 1222,
+      "exact_matches": 0,
+      "exception_matches": 0,
+      "mismatches": 1222,
+      "exact_match_rate": 0.0,
+      "accepted_match_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source_file": "data/noisy/expanded-run/L1+L2+L3+L4+L5/L1+L2+L3+L4+L5_lab_result.csv",
+  "truth_source": "data/noisy/expanded-run/L1+L2+L3+L4+L5/source_term_map.csv",
+  "label_field": "lab_name",
+  "review_channels": [
+    {
+      "source_field": "lab_name",
+      "source_value_type": "name",
+      "relationship_types": [],
+      "match_policy": "row_specific"
+    }
+  ],
+  "reviewed_source_labels": 50,
+  "exact_source_labels": 46,
+  "mismatched_source_labels": 4,
+  "affected_rows_total": 46,
+  "classification_counts": {
+    "likely_wrong": 4,
+    "acceptable_alternate": 0,
+    "ambiguous_alias": 0
+  }
+}

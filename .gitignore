@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+htmlcov/
+.coverage
+.coverage.*
+.hypothesis/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# AI agent / tool config
+.claude/
+.codex
+.codex/
+.cache/
+.playwright-mcp/
+test-results/
+
+# Generated synthetic data and results (reproducible, not versioned)
+data/
+results/
+vendor/
+tests/fixtures/synthea-expanded/
+
+# Logs
+*.log

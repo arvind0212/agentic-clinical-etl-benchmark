@@ -1,0 +1,1064 @@
+pk,field,rule_id,truth_value,agent_value,accepted_value,rationale
+14,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+14,value_source_value,count_103uL_to_109L,9.3,9.3 10^9/L,9.3 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+16,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+16,value_source_value,count_103uL_to_109L,283.7,283.7 10^9/L,283.7 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+21,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+21,value_source_value,rbc_106uL_to_1012L,5.2,5.2 10^12/L,5.2 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+42,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+42,value_source_value,count_103uL_to_109L,10.4,10.4 10^9/L,10.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+44,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+44,value_source_value,count_103uL_to_109L,444.8,444.8 10^9/L,444.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+49,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+49,value_source_value,rbc_106uL_to_1012L,4.0,4.0 10^12/L,4.0 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+61,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+61,value_source_value,count_103uL_to_109L,8.9,8.9 10^9/L,8.9 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+63,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+63,value_source_value,count_103uL_to_109L,<418.4,<418.4 10^9/L,<418.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+68,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+68,value_source_value,rbc_106uL_to_1012L,5.1,5.1 10^12/L,5.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+77,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+77,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+77,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+77,value_as_number,glucose_mgdl_to_mmoll,65.5,3.635213,3.635213,Accepted via measurement unit/value semantic equivalence review.
+77,value_source_value,glucose_mgdl_to_mmoll,65.5,3.635213 mmol/L,3.635213 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+79,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+79,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+79,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+79,value_as_number,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+79,value_source_value,creatinine_mgdl_to_umoll,0.7,61.88 umol/L,61.88 umol/L,Accepted via measurement unit/value semantic equivalence review.
+80,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+80,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+80,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+80,value_as_number,calcium_mgdl_to_mmoll,9.3,2.32035,2.32035,Accepted via measurement unit/value semantic equivalence review.
+80,value_source_value,calcium_mgdl_to_mmoll,9.3,2.32035 mmol/L,2.32035 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+82,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+82,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+82,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+82,value_as_number,bun_mgdl_to_mmoll,7.2,2.5704,2.5704,Accepted via measurement unit/value semantic equivalence review.
+82,value_source_value,bun_mgdl_to_mmoll,7.2,2.5704 mmol/L,2.5704 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+85,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+85,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+85,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+85,value_as_number,calcium_mgdl_to_mmoll,8.6,2.1457,2.1457,Accepted via measurement unit/value semantic equivalence review.
+85,value_source_value,calcium_mgdl_to_mmoll,8.6,2.1457 mmol/L,2.1457 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+94,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+94,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+94,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+94,value_as_number,creatinine_mgdl_to_umoll,0.9,79.56,79.56,Accepted via measurement unit/value semantic equivalence review.
+94,value_source_value,creatinine_mgdl_to_umoll,0.9,79.56 umol/L,79.56 umol/L,Accepted via measurement unit/value semantic equivalence review.
+95,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+95,value_source_value,ferritin_ugL_to_ngmL,134.3,134.3 ng/mL,134.3 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+96,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+96,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+96,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+96,value_as_number,glucose_mgdl_to_mmoll,83.5,4.634203,4.634203,Accepted via measurement unit/value semantic equivalence review.
+96,value_source_value,glucose_mgdl_to_mmoll,83.5,4.634203 mmol/L,4.634203 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+104,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+104,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+104,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+104,value_as_number,bun_mgdl_to_mmoll,12.5,4.4625,4.4625,Accepted via measurement unit/value semantic equivalence review.
+104,value_source_value,bun_mgdl_to_mmoll,12.5,4.4625 mmol/L,4.4625 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+105,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+105,value_source_value,ntprobnp_pgml_to_ngL,678.1,678.1 ng/L,678.1 ng/L,Accepted via measurement unit/value semantic equivalence review.
+109,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+109,value_source_value,count_103uL_to_109L,10.6,10.6 10^9/L,10.6 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+112,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+112,value_source_value,count_103uL_to_109L,372.1,372.1 10^9/L,372.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+117,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+117,value_source_value,rbc_106uL_to_1012L,4.0,4.0 10^12/L,4.0 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+118,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+118,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+124,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+124,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+124,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+124,value_as_number,glucose_mgdl_to_mmoll,98.1,5.444495,5.444495,Accepted via measurement unit/value semantic equivalence review.
+124,value_source_value,glucose_mgdl_to_mmoll,98.1,5.444495 mmol/L,5.444495 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+126,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+126,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+126,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+126,value_as_number,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+126,value_source_value,creatinine_mgdl_to_umoll,0.7,61.88 umol/L,61.88 umol/L,Accepted via measurement unit/value semantic equivalence review.
+127,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+127,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+127,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+127,value_as_number,calcium_mgdl_to_mmoll,10.0,2.495,2.495,Accepted via measurement unit/value semantic equivalence review.
+127,value_source_value,calcium_mgdl_to_mmoll,10.0,2.495 mmol/L,2.495 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+129,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+129,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+129,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+129,value_as_number,bun_mgdl_to_mmoll,14.0,4.998,4.998,Accepted via measurement unit/value semantic equivalence review.
+129,value_source_value,bun_mgdl_to_mmoll,14.0,4.998 mmol/L,4.998 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+137,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+137,value_source_value,count_103uL_to_109L,6.3,6.3 10^9/L,6.3 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+139,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+139,value_source_value,count_103uL_to_109L,319.4,319.4 10^9/L,319.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+144,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+144,value_source_value,rbc_106uL_to_1012L,4.9,4.9 10^12/L,4.9 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+165,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+165,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+165,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+165,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+165,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+174,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+174,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+174,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+174,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+174,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+175,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+175,value_source_value,ferritin_ugL_to_ngmL,31.8,31.8 ng/mL,31.8 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+176,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+176,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+176,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+176,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+176,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+184,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+184,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+184,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+184,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+184,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+185,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+185,value_source_value,ntprobnp_pgml_to_ngL,963.2,963.2 ng/L,963.2 ng/L,Accepted via measurement unit/value semantic equivalence review.
+189,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+189,value_source_value,count_103uL_to_109L,9.8,9.8 10^9/L,9.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+192,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+192,value_source_value,count_103uL_to_109L,429.4,429.4 10^9/L,429.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+197,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+197,value_source_value,rbc_106uL_to_1012L,4.2,4.2 10^12/L,4.2 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+198,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+202,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+202,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+202,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+202,value_as_number,calcium_mgdl_to_mmoll,9.4,2.3453,2.3453,Accepted via measurement unit/value semantic equivalence review.
+202,value_source_value,calcium_mgdl_to_mmoll,9.4,2.3453 mmol/L,2.3453 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+211,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+211,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+211,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+211,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+211,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+212,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+212,value_source_value,ferritin_ugL_to_ngmL,121.3,121.3 ng/mL,121.3 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+213,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+213,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+213,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+213,value_as_number,glucose_mgdl_to_mmoll,89.6,4.97275,4.97275,Accepted via measurement unit/value semantic equivalence review.
+213,value_source_value,glucose_mgdl_to_mmoll,89.6,4.97275 mmol/L,4.97275 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+221,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+221,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+221,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+221,value_as_number,bun_mgdl_to_mmoll,11.9,4.2483,4.2483,Accepted via measurement unit/value semantic equivalence review.
+221,value_source_value,bun_mgdl_to_mmoll,11.9,4.2483 mmol/L,4.2483 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+222,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+222,value_source_value,ntprobnp_pgml_to_ngL,534.1,534.1 ng/L,534.1 ng/L,Accepted via measurement unit/value semantic equivalence review.
+226,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+226,value_source_value,count_103uL_to_109L,5.5,5.5 10^9/L,5.5 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+229,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+229,value_source_value,count_103uL_to_109L,245.3,245.3 10^9/L,245.3 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+234,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+234,value_source_value,rbc_106uL_to_1012L,4.2,4.2 10^12/L,4.2 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+235,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+235,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+240,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+240,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+240,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+240,value_as_number,calcium_mgdl_to_mmoll,9.0,2.2455,2.2455,Accepted via measurement unit/value semantic equivalence review.
+240,value_source_value,calcium_mgdl_to_mmoll,9.0,2.2455 mmol/L,2.2455 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+249,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+249,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+249,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+249,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+249,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+250,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+250,value_source_value,ferritin_ugL_to_ngmL,33.8,33.8 ng/mL,33.8 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+251,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+251,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+251,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+251,value_as_number,glucose_mgdl_to_mmoll,85.0,4.717452,4.717452,Accepted via measurement unit/value semantic equivalence review.
+251,value_source_value,glucose_mgdl_to_mmoll,85.0,4.717452 mmol/L,4.717452 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+259,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+259,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+259,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+259,value_as_number,bun_mgdl_to_mmoll,10.5,3.7485,3.7485,Accepted via measurement unit/value semantic equivalence review.
+259,value_source_value,bun_mgdl_to_mmoll,10.5,3.7485 mmol/L,3.7485 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+260,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+260,value_source_value,ntprobnp_pgml_to_ngL,1880.5,1880.5 ng/L,1880.5 ng/L,Accepted via measurement unit/value semantic equivalence review.
+264,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+264,value_source_value,count_103uL_to_109L,8.5,8.5 10^9/L,8.5 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+267,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+267,value_source_value,count_103uL_to_109L,350.1,350.1 10^9/L,350.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+272,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+272,value_source_value,rbc_106uL_to_1012L,5.7,5.7 10^12/L,5.7 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+273,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+273,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+276,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+276,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+276,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+276,value_as_number,calcium_mgdl_to_mmoll,8.9,2.22055,2.22055,Accepted via measurement unit/value semantic equivalence review.
+276,value_source_value,calcium_mgdl_to_mmoll,8.9,2.22055 mmol/L,2.22055 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+285,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+285,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+285,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+285,value_as_number,creatinine_mgdl_to_umoll,1.4,123.76,123.76,Accepted via measurement unit/value semantic equivalence review.
+285,value_source_value,creatinine_mgdl_to_umoll,1.4,123.76 umol/L,123.76 umol/L,Accepted via measurement unit/value semantic equivalence review.
+286,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+286,value_source_value,ferritin_ugL_to_ngmL,91.7,91.7 ng/mL,91.7 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+287,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+287,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+287,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+287,value_as_number,glucose_mgdl_to_mmoll,64.1,3.557514,3.557514,Accepted via measurement unit/value semantic equivalence review.
+287,value_source_value,glucose_mgdl_to_mmoll,64.1,3.557514 mmol/L,3.557514 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+295,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+295,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+295,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+295,value_as_number,bun_mgdl_to_mmoll,16.4,5.8548,5.8548,Accepted via measurement unit/value semantic equivalence review.
+295,value_source_value,bun_mgdl_to_mmoll,16.4,5.8548 mmol/L,5.8548 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+296,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+296,value_source_value,ntprobnp_pgml_to_ngL,1105.2,1105.2 ng/L,1105.2 ng/L,Accepted via measurement unit/value semantic equivalence review.
+300,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+300,value_source_value,count_103uL_to_109L,6.6,6.6 10^9/L,6.6 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+303,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+303,value_source_value,count_103uL_to_109L,167.2,167.2 10^9/L,167.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+308,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+308,value_source_value,rbc_106uL_to_1012L,5.2,5.2 10^12/L,5.2 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+309,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+309,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+312,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+312,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+312,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+312,value_as_number,calcium_mgdl_to_mmoll,8.9,2.22055,2.22055,Accepted via measurement unit/value semantic equivalence review.
+312,value_source_value,calcium_mgdl_to_mmoll,8.9,2.22055 mmol/L,2.22055 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+321,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+321,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+321,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+321,value_as_number,creatinine_mgdl_to_umoll,1.4,123.76,123.76,Accepted via measurement unit/value semantic equivalence review.
+321,value_source_value,creatinine_mgdl_to_umoll,1.4,123.76 umol/L,123.76 umol/L,Accepted via measurement unit/value semantic equivalence review.
+322,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+322,value_source_value,ferritin_ugL_to_ngmL,140.8,140.8 ng/mL,140.8 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+323,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+323,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+323,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+323,value_as_number,glucose_mgdl_to_mmoll,64.1,3.557514,3.557514,Accepted via measurement unit/value semantic equivalence review.
+323,value_source_value,glucose_mgdl_to_mmoll,64.1,3.557514 mmol/L,3.557514 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+331,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+331,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+331,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+331,value_as_number,bun_mgdl_to_mmoll,16.4,5.8548,5.8548,Accepted via measurement unit/value semantic equivalence review.
+331,value_source_value,bun_mgdl_to_mmoll,16.4,5.8548 mmol/L,5.8548 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+332,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+332,value_source_value,ntprobnp_pgml_to_ngL,1144.6,1144.6 ng/L,1144.6 ng/L,Accepted via measurement unit/value semantic equivalence review.
+336,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+336,value_source_value,count_103uL_to_109L,8.5,8.5 10^9/L,8.5 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+339,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+339,value_source_value,count_103uL_to_109L,319.2,319.2 10^9/L,319.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+344,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+344,value_source_value,rbc_106uL_to_1012L,5.2,5.2 10^12/L,5.2 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+345,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+345,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+349,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+349,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+349,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+349,value_as_number,glucose_mgdl_to_mmoll,78.7,4.367806,4.367806,Accepted via measurement unit/value semantic equivalence review.
+349,value_source_value,glucose_mgdl_to_mmoll,78.7,4.367806 mmol/L,4.367806 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+351,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+351,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+351,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+351,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+351,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+352,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+352,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+352,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+352,value_as_number,calcium_mgdl_to_mmoll,9.0,2.2455,2.2455,Accepted via measurement unit/value semantic equivalence review.
+352,value_source_value,calcium_mgdl_to_mmoll,9.0,2.2455 mmol/L,2.2455 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+354,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+354,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+354,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+354,value_as_number,bun_mgdl_to_mmoll,7.8,2.7846,2.7846,Accepted via measurement unit/value semantic equivalence review.
+354,value_source_value,bun_mgdl_to_mmoll,7.8,2.7846 mmol/L,2.7846 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+358,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+358,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+358,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+358,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+358,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+367,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+367,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+367,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+367,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+367,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+368,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+368,value_source_value,ferritin_ugL_to_ngmL,49.2,49.2 ng/mL,49.2 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+369,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+369,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+369,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+369,value_as_number,glucose_mgdl_to_mmoll,99.5,5.522194,5.522194,Accepted via measurement unit/value semantic equivalence review.
+369,value_source_value,glucose_mgdl_to_mmoll,99.5,5.522194 mmol/L,5.522194 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+377,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+377,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+377,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+377,value_as_number,bun_mgdl_to_mmoll,8.0,2.856,2.856,Accepted via measurement unit/value semantic equivalence review.
+377,value_source_value,bun_mgdl_to_mmoll,8.0,2.856 mmol/L,2.856 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+378,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+378,value_source_value,ntprobnp_pgml_to_ngL,<703.8,<703.8 ng/L,<703.8 ng/L,Accepted via measurement unit/value semantic equivalence review.
+382,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+382,value_source_value,count_103uL_to_109L,7.8,7.8 10^9/L,7.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+385,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+385,value_source_value,count_103uL_to_109L,323.0,323.0 10^9/L,323.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+390,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+390,value_source_value,rbc_106uL_to_1012L,5.1,5.1 10^12/L,5.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+391,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+391,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+395,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+395,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+395,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+395,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+395,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+404,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+404,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+404,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+404,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+404,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+405,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+405,value_source_value,ferritin_ugL_to_ngmL,68.6,68.6 ng/mL,68.6 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+406,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+406,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+406,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+406,value_as_number,glucose_mgdl_to_mmoll,99.5,5.522194,5.522194,Accepted via measurement unit/value semantic equivalence review.
+406,value_source_value,glucose_mgdl_to_mmoll,99.5,5.522194 mmol/L,5.522194 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+414,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+414,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+414,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+414,value_as_number,bun_mgdl_to_mmoll,8.0,2.856,2.856,Accepted via measurement unit/value semantic equivalence review.
+414,value_source_value,bun_mgdl_to_mmoll,8.0,2.856 mmol/L,2.856 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+415,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+415,value_source_value,ntprobnp_pgml_to_ngL,1660.9,1660.9 ng/L,1660.9 ng/L,Accepted via measurement unit/value semantic equivalence review.
+419,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+419,value_source_value,count_103uL_to_109L,9.1,9.1 10^9/L,9.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+422,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+422,value_source_value,count_103uL_to_109L,232.4,232.4 10^9/L,232.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+427,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+427,value_source_value,rbc_106uL_to_1012L,5.1,5.1 10^12/L,5.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+428,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+428,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+431,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+431,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+431,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+431,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+431,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+440,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+440,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+440,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+440,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+440,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+441,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+441,value_source_value,ferritin_ugL_to_ngmL,81.3,81.3 ng/mL,81.3 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+442,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+442,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+442,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+442,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+442,value_source_value,glucose_mgdl_to_mmoll,65.6,3.640763 mmol/L,3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+450,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+450,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+450,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+450,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+450,value_source_value,bun_mgdl_to_mmoll,19.3,6.8901 mmol/L,6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+451,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+451,value_source_value,ntprobnp_pgml_to_ngL,1607.3,1607.3 ng/L,1607.3 ng/L,Accepted via measurement unit/value semantic equivalence review.
+455,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+455,value_source_value,count_103uL_to_109L,3.9,3.9 10^9/L,3.9 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+458,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+458,value_source_value,count_103uL_to_109L,217.9,217.9 10^9/L,217.9 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+463,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+463,value_source_value,rbc_106uL_to_1012L,5.0,5.0 10^12/L,5.0 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+464,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+464,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+467,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+467,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+467,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+467,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+467,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+476,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+476,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+476,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+476,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+476,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+477,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+477,value_source_value,ferritin_ugL_to_ngmL,47.3,47.3 ng/mL,47.3 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+478,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+478,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+478,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+478,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+478,value_source_value,glucose_mgdl_to_mmoll,65.6,3.640763 mmol/L,3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+486,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+486,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+486,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+486,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+486,value_source_value,bun_mgdl_to_mmoll,19.3,6.8901 mmol/L,6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+487,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+487,value_source_value,ntprobnp_pgml_to_ngL,1317.2,1317.2 ng/L,1317.2 ng/L,Accepted via measurement unit/value semantic equivalence review.
+491,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+491,value_source_value,count_103uL_to_109L,6.1,6.1 10^9/L,6.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+494,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+494,value_source_value,count_103uL_to_109L,373.2,373.2 10^9/L,373.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+499,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+499,value_source_value,rbc_106uL_to_1012L,4.1,4.1 10^12/L,4.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+500,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+500,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+503,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+503,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+503,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+503,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+503,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+512,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+512,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+512,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+512,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+512,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+513,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+513,value_source_value,ferritin_ugL_to_ngmL,58.0,58.0 ng/mL,58.0 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+514,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+514,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+514,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+514,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+514,value_source_value,glucose_mgdl_to_mmoll,65.6,3.640763 mmol/L,3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+522,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+522,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+522,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+522,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+522,value_source_value,bun_mgdl_to_mmoll,19.3,6.8901 mmol/L,6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+523,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+523,value_source_value,ntprobnp_pgml_to_ngL,<1440.3,<1440.3 ng/L,<1440.3 ng/L,Accepted via measurement unit/value semantic equivalence review.
+527,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+527,value_source_value,count_103uL_to_109L,7.1,7.1 10^9/L,7.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+530,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+530,value_source_value,count_103uL_to_109L,216.8,216.8 10^9/L,216.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+535,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+535,value_source_value,rbc_106uL_to_1012L,5.4,5.4 10^12/L,5.4 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+536,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+536,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+539,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+539,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+539,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+539,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+539,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+548,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+548,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+548,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+548,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+548,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+549,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+549,value_source_value,ferritin_ugL_to_ngmL,107.2,107.2 ng/mL,107.2 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+550,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+550,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+550,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+550,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+550,value_source_value,glucose_mgdl_to_mmoll,65.6,3.640763 mmol/L,3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+558,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+558,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+558,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+558,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+558,value_source_value,bun_mgdl_to_mmoll,19.3,6.8901 mmol/L,6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+559,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+559,value_source_value,ntprobnp_pgml_to_ngL,482.5,482.5 ng/L,482.5 ng/L,Accepted via measurement unit/value semantic equivalence review.
+563,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+563,value_source_value,count_103uL_to_109L,>9.1,>9.1 10^9/L,>9.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+566,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+566,value_source_value,count_103uL_to_109L,<268.5,<268.5 10^9/L,<268.5 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+571,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+571,value_source_value,rbc_106uL_to_1012L,<4.5,<4.5 10^12/L,<4.5 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+572,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+572,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+575,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+575,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+575,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+575,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+575,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+584,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+584,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+584,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+584,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+584,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+585,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+585,value_source_value,ferritin_ugL_to_ngmL,123.5,123.5 ng/mL,123.5 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+586,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+586,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+586,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+586,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+586,value_source_value,glucose_mgdl_to_mmoll,65.6,3.640763 mmol/L,3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+594,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+594,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+594,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+594,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+594,value_source_value,bun_mgdl_to_mmoll,19.3,6.8901 mmol/L,6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+595,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+595,value_source_value,ntprobnp_pgml_to_ngL,950.8,950.8 ng/L,950.8 ng/L,Accepted via measurement unit/value semantic equivalence review.
+599,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+599,value_source_value,count_103uL_to_109L,8.0,8.0 10^9/L,8.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+602,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+602,value_source_value,count_103uL_to_109L,357.1,357.1 10^9/L,357.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+607,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+607,value_source_value,rbc_106uL_to_1012L,5.5,5.5 10^12/L,5.5 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+608,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+611,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+611,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+611,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+611,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+611,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+620,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+620,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+620,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+620,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+620,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+621,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+621,value_source_value,ferritin_ugL_to_ngmL,89.2,89.2 ng/mL,89.2 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+622,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+622,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+622,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+622,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+622,value_source_value,glucose_mgdl_to_mmoll,65.6,3.640763 mmol/L,3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+630,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+630,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+630,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+630,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+630,value_source_value,bun_mgdl_to_mmoll,19.3,6.8901 mmol/L,6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+631,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+631,value_source_value,ntprobnp_pgml_to_ngL,<696.9,<696.9 ng/L,<696.9 ng/L,Accepted via measurement unit/value semantic equivalence review.
+635,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+635,value_source_value,count_103uL_to_109L,5.2,5.2 10^9/L,5.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+638,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+638,value_source_value,count_103uL_to_109L,318.4,318.4 10^9/L,318.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+643,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+643,value_source_value,rbc_106uL_to_1012L,3.9,3.9 10^12/L,3.9 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+644,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+647,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+647,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+647,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+647,value_as_number,calcium_mgdl_to_mmoll,9.9,2.47005,2.47005,Accepted via measurement unit/value semantic equivalence review.
+647,value_source_value,calcium_mgdl_to_mmoll,9.9,2.47005 mmol/L,2.47005 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+656,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+656,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+656,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+656,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+656,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+657,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+657,value_source_value,ferritin_ugL_to_ngmL,149.2,149.2 ng/mL,149.2 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+658,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+658,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+658,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+658,value_as_number,glucose_mgdl_to_mmoll,79.6,4.417755,4.417755,Accepted via measurement unit/value semantic equivalence review.
+658,value_source_value,glucose_mgdl_to_mmoll,79.6,4.417755 mmol/L,4.417755 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+666,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+666,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+666,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+666,value_as_number,bun_mgdl_to_mmoll,17.2,6.1404,6.1404,Accepted via measurement unit/value semantic equivalence review.
+666,value_source_value,bun_mgdl_to_mmoll,17.2,6.1404 mmol/L,6.1404 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+667,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+667,value_source_value,ntprobnp_pgml_to_ngL,1121.6,1121.6 ng/L,1121.6 ng/L,Accepted via measurement unit/value semantic equivalence review.
+671,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+671,value_source_value,count_103uL_to_109L,4.4,4.4 10^9/L,4.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+674,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+674,value_source_value,count_103uL_to_109L,437.1,437.1 10^9/L,437.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+679,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+679,value_source_value,rbc_106uL_to_1012L,5.1,5.1 10^12/L,5.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+680,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+680,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+685,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+685,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+685,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+685,value_as_number,glucose_mgdl_to_mmoll,74.5,4.134708,4.134708,Accepted via measurement unit/value semantic equivalence review.
+685,value_source_value,glucose_mgdl_to_mmoll,74.5,4.134708 mmol/L,4.134708 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+687,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+687,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+687,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+687,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+687,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+688,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+688,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+688,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+688,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+688,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+690,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+690,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+690,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+690,value_as_number,bun_mgdl_to_mmoll,17.4,6.2118,6.2118,Accepted via measurement unit/value semantic equivalence review.
+690,value_source_value,bun_mgdl_to_mmoll,17.4,6.2118 mmol/L,6.2118 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+694,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+694,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+694,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+694,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+694,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+696,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+696,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+696,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+696,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+696,value_source_value,creatinine_mgdl_to_umoll,<1.1,<97.24 umol/L,<97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+697,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+697,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+697,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+697,value_as_number,calcium_mgdl_to_mmoll,8.9,2.22055,2.22055,Accepted via measurement unit/value semantic equivalence review.
+697,value_source_value,calcium_mgdl_to_mmoll,8.9,2.22055 mmol/L,2.22055 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+699,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+699,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+699,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+699,value_as_number,bun_mgdl_to_mmoll,9.4,3.3558,3.3558,Accepted via measurement unit/value semantic equivalence review.
+699,value_source_value,bun_mgdl_to_mmoll,9.4,3.3558 mmol/L,3.3558 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+702,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+702,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+702,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+702,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+702,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+711,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+711,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+711,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+711,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+711,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+712,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+712,value_source_value,ferritin_ugL_to_ngmL,69.7,69.7 ng/mL,69.7 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+713,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+713,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+713,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+713,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+713,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+721,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+721,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+721,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+721,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+721,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+722,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+722,value_source_value,ntprobnp_pgml_to_ngL,1380.6,1380.6 ng/L,1380.6 ng/L,Accepted via measurement unit/value semantic equivalence review.
+726,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+726,value_source_value,count_103uL_to_109L,9.1,9.1 10^9/L,9.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+729,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+729,value_source_value,count_103uL_to_109L,209.7,209.7 10^9/L,209.7 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+734,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+734,value_source_value,rbc_106uL_to_1012L,3.9,3.9 10^12/L,3.9 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+735,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+735,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+738,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+738,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+738,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+738,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+738,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+747,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+747,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+747,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+747,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+747,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+748,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+748,value_source_value,ferritin_ugL_to_ngmL,54.2,54.2 ng/mL,54.2 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+749,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+749,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+749,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+749,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+749,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+757,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+757,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+757,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+757,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+757,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+758,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+758,value_source_value,ntprobnp_pgml_to_ngL,<886.0,<886.0 ng/L,<886.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+762,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+762,value_source_value,count_103uL_to_109L,6.8,6.8 10^9/L,6.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+765,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+765,value_source_value,count_103uL_to_109L,316.8,316.8 10^9/L,316.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+770,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+770,value_source_value,rbc_106uL_to_1012L,5.1,5.1 10^12/L,5.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+771,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+771,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+774,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+774,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+774,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+774,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+774,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+783,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+783,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+783,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+783,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+783,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+784,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+784,value_source_value,ferritin_ugL_to_ngmL,115.1,115.1 ng/mL,115.1 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+785,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+785,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+785,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+785,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+785,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+793,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+793,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+793,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+793,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+793,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+794,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+794,value_source_value,ntprobnp_pgml_to_ngL,1824.2,1824.2 ng/L,1824.2 ng/L,Accepted via measurement unit/value semantic equivalence review.
+798,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+798,value_source_value,count_103uL_to_109L,7.0,7.0 10^9/L,7.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+801,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+801,value_source_value,count_103uL_to_109L,283.9,283.9 10^9/L,283.9 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+806,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+806,value_source_value,rbc_106uL_to_1012L,4.1,4.1 10^12/L,4.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+807,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+807,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+810,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+810,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+810,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+810,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+810,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+819,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+819,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+819,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+819,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+819,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+820,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+820,value_source_value,ferritin_ugL_to_ngmL,74.8,74.8 ng/mL,74.8 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+821,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+821,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+821,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+821,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+821,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+829,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+829,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+829,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+829,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+829,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+830,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+830,value_source_value,ntprobnp_pgml_to_ngL,798.2,798.2 ng/L,798.2 ng/L,Accepted via measurement unit/value semantic equivalence review.
+834,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+834,value_source_value,count_103uL_to_109L,8.2,8.2 10^9/L,8.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+837,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+837,value_source_value,count_103uL_to_109L,>233.2,>233.2 10^9/L,>233.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+842,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+842,value_source_value,rbc_106uL_to_1012L,5.1,5.1 10^12/L,5.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+843,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+843,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+846,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+846,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+846,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+846,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+846,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+855,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+855,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+855,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+855,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+855,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+856,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+856,value_source_value,ferritin_ugL_to_ngmL,149.7,149.7 ng/mL,149.7 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+857,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+857,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+857,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+857,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+857,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+865,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+865,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+865,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+865,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+865,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+866,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+866,value_source_value,ntprobnp_pgml_to_ngL,1804.5,1804.5 ng/L,1804.5 ng/L,Accepted via measurement unit/value semantic equivalence review.
+870,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+870,value_source_value,count_103uL_to_109L,3.6,3.6 10^9/L,3.6 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+873,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+873,value_source_value,count_103uL_to_109L,252.4,252.4 10^9/L,252.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+878,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+878,value_source_value,rbc_106uL_to_1012L,3.9,3.9 10^12/L,3.9 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+879,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+879,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+882,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+882,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+882,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+882,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+882,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+891,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+891,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+891,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+891,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+891,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+892,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+892,value_source_value,ferritin_ugL_to_ngmL,>73.7,>73.7 ng/mL,>73.7 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+893,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+893,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+893,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+893,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+893,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+901,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+901,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+901,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+901,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+901,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+902,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+902,value_source_value,ntprobnp_pgml_to_ngL,1248.7,1248.7 ng/L,1248.7 ng/L,Accepted via measurement unit/value semantic equivalence review.
+906,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+906,value_source_value,count_103uL_to_109L,7.3,7.3 10^9/L,7.3 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+909,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+909,value_source_value,count_103uL_to_109L,407.7,407.7 10^9/L,407.7 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+914,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+914,value_source_value,rbc_106uL_to_1012L,4.0,4.0 10^12/L,4.0 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+915,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+915,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+918,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+918,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+918,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+918,value_as_number,calcium_mgdl_to_mmoll,9.1,2.27045,2.27045,Accepted via measurement unit/value semantic equivalence review.
+918,value_source_value,calcium_mgdl_to_mmoll,9.1,2.27045 mmol/L,2.27045 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+927,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+927,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+927,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+927,value_as_number,creatinine_mgdl_to_umoll,1.2,106.08,106.08,Accepted via measurement unit/value semantic equivalence review.
+927,value_source_value,creatinine_mgdl_to_umoll,1.2,106.08 umol/L,106.08 umol/L,Accepted via measurement unit/value semantic equivalence review.
+928,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+928,value_source_value,ferritin_ugL_to_ngmL,40.7,40.7 ng/mL,40.7 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+929,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+929,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+929,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+929,value_as_number,glucose_mgdl_to_mmoll,86.7,4.811801,4.811801,Accepted via measurement unit/value semantic equivalence review.
+929,value_source_value,glucose_mgdl_to_mmoll,86.7,4.811801 mmol/L,4.811801 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+937,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+937,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+937,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+937,value_as_number,bun_mgdl_to_mmoll,13.9,4.9623,4.9623,Accepted via measurement unit/value semantic equivalence review.
+937,value_source_value,bun_mgdl_to_mmoll,13.9,4.9623 mmol/L,4.9623 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+938,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+938,value_source_value,ntprobnp_pgml_to_ngL,1330.0,1330.0 ng/L,1330.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+942,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+942,value_source_value,count_103uL_to_109L,<9.0,<9.0 10^9/L,<9.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+945,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+945,value_source_value,count_103uL_to_109L,313.0,313.0 10^9/L,313.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+950,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+950,value_source_value,rbc_106uL_to_1012L,4.6,4.6 10^12/L,4.6 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+951,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+951,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+954,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+954,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+954,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+954,value_as_number,calcium_mgdl_to_mmoll,8.9,2.22055,2.22055,Accepted via measurement unit/value semantic equivalence review.
+954,value_source_value,calcium_mgdl_to_mmoll,8.9,2.22055 mmol/L,2.22055 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+963,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+963,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+963,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+963,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+963,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+964,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+964,value_source_value,ferritin_ugL_to_ngmL,126.9,126.9 ng/mL,126.9 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+965,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+965,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+965,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+965,value_as_number,glucose_mgdl_to_mmoll,79.6,4.417755,4.417755,Accepted via measurement unit/value semantic equivalence review.
+965,value_source_value,glucose_mgdl_to_mmoll,79.6,4.417755 mmol/L,4.417755 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+973,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+973,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+973,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+973,value_as_number,bun_mgdl_to_mmoll,17.8,6.3546,6.3546,Accepted via measurement unit/value semantic equivalence review.
+973,value_source_value,bun_mgdl_to_mmoll,17.8,6.3546 mmol/L,6.3546 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+974,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+974,value_source_value,ntprobnp_pgml_to_ngL,346.9,346.9 ng/L,346.9 ng/L,Accepted via measurement unit/value semantic equivalence review.
+978,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+978,value_source_value,count_103uL_to_109L,7.8,7.8 10^9/L,7.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+981,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+981,value_source_value,count_103uL_to_109L,177.0,177.0 10^9/L,177.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+986,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+986,value_source_value,rbc_106uL_to_1012L,4.1,4.1 10^12/L,4.1 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+987,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+987,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+990,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+990,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+990,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+990,value_as_number,calcium_mgdl_to_mmoll,9.0,2.2455,2.2455,Accepted via measurement unit/value semantic equivalence review.
+990,value_source_value,calcium_mgdl_to_mmoll,9.0,2.2455 mmol/L,2.2455 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+999,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+999,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+999,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+999,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+999,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1000,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1000,value_source_value,ferritin_ugL_to_ngmL,96.1,96.1 ng/mL,96.1 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1001,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1001,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1001,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1001,value_as_number,glucose_mgdl_to_mmoll,85.0,4.717452,4.717452,Accepted via measurement unit/value semantic equivalence review.
+1001,value_source_value,glucose_mgdl_to_mmoll,85.0,4.717452 mmol/L,4.717452 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1009,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1009,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1009,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1009,value_as_number,bun_mgdl_to_mmoll,10.5,3.7485,3.7485,Accepted via measurement unit/value semantic equivalence review.
+1009,value_source_value,bun_mgdl_to_mmoll,10.5,3.7485 mmol/L,3.7485 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1010,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1010,value_source_value,ntprobnp_pgml_to_ngL,1402.5,1402.5 ng/L,1402.5 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1014,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1014,value_source_value,count_103uL_to_109L,5.4,5.4 10^9/L,5.4 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1017,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1017,value_source_value,count_103uL_to_109L,433.1,433.1 10^9/L,433.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1022,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1022,value_source_value,rbc_106uL_to_1012L,5.6,5.6 10^12/L,5.6 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1023,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1023,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1026,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+1026,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+1026,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1026,value_as_number,calcium_mgdl_to_mmoll,9.5,2.37025,2.37025,Accepted via measurement unit/value semantic equivalence review.
+1026,value_source_value,calcium_mgdl_to_mmoll,9.5,2.37025 mmol/L,2.37025 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1035,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+1035,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+1035,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+1035,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+1035,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1036,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1036,value_source_value,ferritin_ugL_to_ngmL,119.0,119.0 ng/mL,119.0 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1037,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1037,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1037,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1037,value_as_number,glucose_mgdl_to_mmoll,65.6,3.640763,3.640763,Accepted via measurement unit/value semantic equivalence review.
+1037,value_source_value,glucose_mgdl_to_mmoll,<65.6,<3.640763 mmol/L,<3.640763 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1045,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1045,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1045,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1045,value_as_number,bun_mgdl_to_mmoll,19.3,6.8901,6.8901,Accepted via measurement unit/value semantic equivalence review.
+1045,value_source_value,bun_mgdl_to_mmoll,<19.3,<6.8901 mmol/L,<6.8901 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1046,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1046,value_source_value,ntprobnp_pgml_to_ngL,1344.6,1344.6 ng/L,1344.6 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1050,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1050,value_source_value,count_103uL_to_109L,4.1,4.1 10^9/L,4.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1053,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1053,value_source_value,count_103uL_to_109L,322.0,322.0 10^9/L,322.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1058,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1058,value_source_value,rbc_106uL_to_1012L,4.8,4.8 10^12/L,4.8 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1059,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1059,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1064,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+1064,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+1064,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1064,value_as_number,calcium_mgdl_to_mmoll,9.3,2.32035,2.32035,Accepted via measurement unit/value semantic equivalence review.
+1064,value_source_value,calcium_mgdl_to_mmoll,9.3,2.32035 mmol/L,2.32035 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1073,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+1073,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+1073,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+1073,value_as_number,creatinine_mgdl_to_umoll,0.9,79.56,79.56,Accepted via measurement unit/value semantic equivalence review.
+1073,value_source_value,creatinine_mgdl_to_umoll,0.9,79.56 umol/L,79.56 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1074,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1074,value_source_value,ferritin_ugL_to_ngmL,54.2,54.2 ng/mL,54.2 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1075,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1075,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1075,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1075,value_as_number,glucose_mgdl_to_mmoll,67.5,3.746212,3.746212,Accepted via measurement unit/value semantic equivalence review.
+1075,value_source_value,glucose_mgdl_to_mmoll,67.5,3.746212 mmol/L,3.746212 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1083,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1083,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1083,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1083,value_as_number,bun_mgdl_to_mmoll,9.4,3.3558,3.3558,Accepted via measurement unit/value semantic equivalence review.
+1083,value_source_value,bun_mgdl_to_mmoll,9.4,3.3558 mmol/L,3.3558 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1084,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1084,value_source_value,ntprobnp_pgml_to_ngL,456.7,456.7 ng/L,456.7 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1088,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1088,value_source_value,count_103uL_to_109L,9.0,9.0 10^9/L,9.0 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1091,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1091,value_source_value,count_103uL_to_109L,374.3,374.3 10^9/L,374.3 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1096,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1096,value_source_value,rbc_106uL_to_1012L,5.7,5.7 10^12/L,5.7 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1097,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1097,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1104,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1104,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1104,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1104,value_as_number,glucose_mgdl_to_mmoll,96.1,5.333496,5.333496,Accepted via measurement unit/value semantic equivalence review.
+1104,value_source_value,glucose_mgdl_to_mmoll,96.1,5.333496 mmol/L,5.333496 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1106,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+1106,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+1106,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+1106,value_as_number,creatinine_mgdl_to_umoll,0.9,79.56,79.56,Accepted via measurement unit/value semantic equivalence review.
+1106,value_source_value,creatinine_mgdl_to_umoll,0.9,79.56 umol/L,79.56 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1107,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+1107,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+1107,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1107,value_as_number,calcium_mgdl_to_mmoll,8.9,2.22055,2.22055,Accepted via measurement unit/value semantic equivalence review.
+1107,value_source_value,calcium_mgdl_to_mmoll,8.9,2.22055 mmol/L,2.22055 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1109,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1109,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1109,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1109,value_as_number,bun_mgdl_to_mmoll,18.6,6.6402,6.6402,Accepted via measurement unit/value semantic equivalence review.
+1109,value_source_value,bun_mgdl_to_mmoll,18.6,6.6402 mmol/L,6.6402 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1113,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+1113,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+1113,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1113,value_as_number,calcium_mgdl_to_mmoll,10.0,2.495,2.495,Accepted via measurement unit/value semantic equivalence review.
+1113,value_source_value,calcium_mgdl_to_mmoll,10.0,2.495 mmol/L,2.495 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1122,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+1122,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+1122,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+1122,value_as_number,creatinine_mgdl_to_umoll,1.0,88.4,88.4,Accepted via measurement unit/value semantic equivalence review.
+1122,value_source_value,creatinine_mgdl_to_umoll,1.0,88.4 umol/L,88.4 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1123,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1123,value_source_value,ferritin_ugL_to_ngmL,106.7,106.7 ng/mL,106.7 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1124,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1124,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1124,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1124,value_as_number,glucose_mgdl_to_mmoll,79.9,4.434405,4.434405,Accepted via measurement unit/value semantic equivalence review.
+1124,value_source_value,glucose_mgdl_to_mmoll,79.9,4.434405 mmol/L,4.434405 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1132,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1132,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1132,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1132,value_as_number,bun_mgdl_to_mmoll,12.0,4.284,4.284,Accepted via measurement unit/value semantic equivalence review.
+1132,value_source_value,bun_mgdl_to_mmoll,12.0,4.284 mmol/L,4.284 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1133,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1133,value_source_value,ntprobnp_pgml_to_ngL,259.8,259.8 ng/L,259.8 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1137,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1137,value_source_value,count_103uL_to_109L,6.1,6.1 10^9/L,6.1 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1140,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1140,value_source_value,count_103uL_to_109L,243.8,243.8 10^9/L,243.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1145,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1145,value_source_value,rbc_106uL_to_1012L,5.3,5.3 10^12/L,5.3 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1146,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1146,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1152,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+1152,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+1152,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1152,value_as_number,calcium_mgdl_to_mmoll,9.3,2.32035,2.32035,Accepted via measurement unit/value semantic equivalence review.
+1152,value_source_value,calcium_mgdl_to_mmoll,9.3,2.32035 mmol/L,2.32035 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1161,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+1161,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+1161,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+1161,value_as_number,creatinine_mgdl_to_umoll,0.9,79.56,79.56,Accepted via measurement unit/value semantic equivalence review.
+1161,value_source_value,creatinine_mgdl_to_umoll,0.9,79.56 umol/L,79.56 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1162,unit_source_value,ferritin_ugL_to_ngmL,ug/L,ng/mL,ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1162,value_source_value,ferritin_ugL_to_ngmL,74.0,74.0 ng/mL,74.0 ng/mL,Accepted via measurement unit/value semantic equivalence review.
+1163,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1163,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1163,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1163,value_as_number,glucose_mgdl_to_mmoll,67.5,3.746212,3.746212,Accepted via measurement unit/value semantic equivalence review.
+1163,value_source_value,glucose_mgdl_to_mmoll,67.5,3.746212 mmol/L,3.746212 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1171,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1171,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1171,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1171,value_as_number,bun_mgdl_to_mmoll,9.4,3.3558,3.3558,Accepted via measurement unit/value semantic equivalence review.
+1171,value_source_value,bun_mgdl_to_mmoll,9.4,3.3558 mmol/L,3.3558 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1172,unit_source_value,ntprobnp_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1172,value_source_value,ntprobnp_pgml_to_ngL,577.6,577.6 ng/L,577.6 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1176,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1176,value_source_value,count_103uL_to_109L,8.2,8.2 10^9/L,8.2 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1179,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1179,value_source_value,count_103uL_to_109L,352.8,352.8 10^9/L,352.8 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1184,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1184,value_source_value,rbc_106uL_to_1012L,5.3,5.3 10^12/L,5.3 10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1185,unit_source_value,troponin_pgml_to_ngL,pg/mL,ng/L,ng/L,Accepted via measurement unit/value semantic equivalence review.
+1185,value_source_value,troponin_pgml_to_ngL,0.0,0.0 ng/L,0.0 ng/L,Accepted via measurement unit/value semantic equivalence review.
+1190,range_high,glucose_mgdl_to_mmoll,100.0,5.549944,5.549944,Accepted via measurement unit/value semantic equivalence review.
+1190,range_low,glucose_mgdl_to_mmoll,70.0,3.884961,3.884961,Accepted via measurement unit/value semantic equivalence review.
+1190,unit_source_value,glucose_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1190,value_as_number,glucose_mgdl_to_mmoll,88.3,4.900601,4.900601,Accepted via measurement unit/value semantic equivalence review.
+1190,value_source_value,glucose_mgdl_to_mmoll,88.3,4.900601 mmol/L,4.900601 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1192,range_high,creatinine_mgdl_to_umoll,1.3,114.92,114.92,Accepted via measurement unit/value semantic equivalence review.
+1192,range_low,creatinine_mgdl_to_umoll,0.7,61.88,61.88,Accepted via measurement unit/value semantic equivalence review.
+1192,unit_source_value,creatinine_mgdl_to_umoll,mg/dL,umol/L,umol/L,Accepted via measurement unit/value semantic equivalence review.
+1192,value_as_number,creatinine_mgdl_to_umoll,1.1,97.24,97.24,Accepted via measurement unit/value semantic equivalence review.
+1192,value_source_value,creatinine_mgdl_to_umoll,1.1,97.24 umol/L,97.24 umol/L,Accepted via measurement unit/value semantic equivalence review.
+1193,range_high,calcium_mgdl_to_mmoll,10.5,2.61975,2.61975,Accepted via measurement unit/value semantic equivalence review.
+1193,range_low,calcium_mgdl_to_mmoll,8.5,2.12075,2.12075,Accepted via measurement unit/value semantic equivalence review.
+1193,unit_source_value,calcium_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1193,value_as_number,calcium_mgdl_to_mmoll,9.4,2.3453,2.3453,Accepted via measurement unit/value semantic equivalence review.
+1193,value_source_value,calcium_mgdl_to_mmoll,9.4,2.3453 mmol/L,2.3453 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1195,range_high,bun_mgdl_to_mmoll,20.0,7.14,7.14,Accepted via measurement unit/value semantic equivalence review.
+1195,range_low,bun_mgdl_to_mmoll,7.0,2.499,2.499,Accepted via measurement unit/value semantic equivalence review.
+1195,unit_source_value,bun_mgdl_to_mmoll,mg/dL,mmol/L,mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1195,value_as_number,bun_mgdl_to_mmoll,19.0,6.783,6.783,Accepted via measurement unit/value semantic equivalence review.
+1195,value_source_value,bun_mgdl_to_mmoll,19.0,6.783 mmol/L,6.783 mmol/L,Accepted via measurement unit/value semantic equivalence review.
+1206,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1206,value_source_value,count_103uL_to_109L,7.5,7.5 10^9/L,7.5 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1208,unit_source_value,count_103uL_to_109L,10*3/uL,10^9/L,10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1208,value_source_value,count_103uL_to_109L,403.7,403.7 10^9/L,403.7 10^9/L,Accepted via measurement unit/value semantic equivalence review.
+1213,unit_source_value,rbc_106uL_to_1012L,10*6/uL,10^12/L,10^12/L,Accepted via measurement unit/value semantic equivalence review.
+1213,value_source_value,rbc_106uL_to_1012L,5.2,5.2 10^12/L,5.2 10^12/L,Accepted via measurement unit/value semantic equivalence review.

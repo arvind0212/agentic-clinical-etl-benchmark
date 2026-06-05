@@ -1,0 +1,188 @@
+version: 1
+description: >
+  Target CDM schema definitions for OMOP CDM v5.4 and PCORnet CDM v7.0.
+  Value sets define coded field mappings from canonical values to target-specific codes.
+
+omop:
+  tables:
+    person:
+      source: canonical_patient
+      fields:
+        - {name: person_id, type: integer, required: true}
+        - {name: gender_concept_id, type: integer, required: true}
+        - {name: year_of_birth, type: integer, required: true}
+        - {name: month_of_birth, type: integer, required: false}
+        - {name: day_of_birth, type: integer, required: false}
+        - {name: birth_datetime, type: datetime, required: false}
+        - {name: race_concept_id, type: integer, required: true}
+        - {name: ethnicity_concept_id, type: integer, required: true}
+        - {name: person_source_value, type: string, required: false}
+        - {name: gender_source_value, type: string, required: false}
+        - {name: race_source_value, type: string, required: false}
+        - {name: ethnicity_source_value, type: string, required: false}
+
+    visit_occurrence:
+      source: canonical_encounter
+      fields:
+        - {name: visit_occurrence_id, type: integer, required: true}
+        - {name: person_id, type: integer, required: true}
+        - {name: visit_concept_id, type: integer, required: true}
+        - {name: visit_start_date, type: date, required: true}
+        - {name: visit_start_datetime, type: datetime, required: false}
+        - {name: visit_end_date, type: date, required: true}
+        - {name: visit_end_datetime, type: datetime, required: false}
+        - {name: visit_type_concept_id, type: integer, required: true}
+        - {name: visit_source_value, type: string, required: false}
+
+    measurement:
+      source: canonical_lab_result
+      fields:
+        - {name: measurement_id, type: integer, required: true}
+        - {name: person_id, type: integer, required: true}
+        - {name: measurement_concept_id, type: integer, required: true}
+        - {name: measurement_date, type: date, required: true}
+        - {name: measurement_datetime, type: datetime, required: false}
+        - {name: measurement_type_concept_id, type: integer, required: true}
+        - {name: value_as_number, type: float, required: false}
+        - {name: unit_source_value, type: string, required: false}
+        - {name: range_low, type: float, required: false}
+        - {name: range_high, type: float, required: false}
+        - {name: measurement_source_value, type: string, required: false}
+        - {name: value_source_value, type: string, required: false}
+        - {name: visit_occurrence_id, type: integer, required: false}
+
+    drug_exposure:
+      source: canonical_med_order
+      fields:
+        - {name: drug_exposure_id, type: integer, required: true}
+        - {name: person_id, type: integer, required: true}
+        - {name: drug_concept_id, type: integer, required: true}
+        - {name: drug_exposure_start_date, type: date, required: true}
+        - {name: drug_exposure_start_datetime, type: datetime, required: false}
+        - {name: drug_exposure_end_date, type: date, required: true}
+        - {name: drug_exposure_end_datetime, type: datetime, required: false}
+        - {name: drug_type_concept_id, type: integer, required: true}
+        - {name: quantity, type: float, required: false}
+        - {name: days_supply, type: integer, required: false}
+        - {name: refills, type: integer, required: false}
+        - {name: sig, type: string, required: false}
+        - {name: route_source_value, type: string, required: false}
+        - {name: drug_source_value, type: string, required: false}
+        - {name: visit_occurrence_id, type: integer, required: false}
+
+  value_sets:
+    gender_concept_id:
+      M: 8507
+      F: 8532
+      U: 8551
+    visit_concept_id:
+      inpatient: 9201
+      outpatient: 9202
+      emergency: 9203
+      icu: 9201  # ICU mapped to inpatient per OMOP convention
+    visit_type_concept_id: 32827      # EHR encounter record
+    measurement_type_concept_id: 32817  # EHR
+    drug_type_concept_id: 32838        # EHR prescription
+
+pcornet:
+  tables:
+    demographic:
+      source: canonical_patient
+      fields:
+        - {name: PATID, type: string, required: true}
+        - {name: BIRTH_DATE, type: date, required: false}
+        - {name: SEX, type: string, required: false}
+        - {name: RACE, type: string, required: false}
+        - {name: HISPANIC, type: string, required: false}
+
+    encounter:
+      source: canonical_encounter
+      fields:
+        - {name: ENCOUNTERID, type: string, required: true}
+        - {name: PATID, type: string, required: true}
+        - {name: ENC_TYPE, type: string, required: true}
+        - {name: ADMIT_DATE, type: date, required: true}
+        - {name: ADMIT_TIME, type: time, required: false}
+        - {name: DISCHARGE_DATE, type: date, required: false}
+        - {name: DISCHARGE_TIME, type: time, required: false}
+
+    lab_result_cm:
+      source: canonical_lab_result
+      fields:
+        - {name: LAB_RESULT_CM_ID, type: string, required: true}
+        - {name: PATID, type: string, required: true}
+        - {name: ENCOUNTERID, type: string, required: false}
+        - {name: LAB_NAME, type: string, required: false}
+        - {name: SPECIMEN_SOURCE, type: string, required: false}
+        - {name: LAB_LOINC, type: string, required: false}
+        - {name: LAB_RESULT_DATE, type: date, required: false}
+        - {name: LAB_RESULT_TIME, type: time, required: false}
+        - {name: RESULT_NUM, type: float, required: false}
+        - {name: RESULT_QUAL, type: string, required: false}
+        - {name: RESULT_UNIT, type: string, required: false}
+        - {name: NORM_RANGE_LOW, type: string, required: false}
+        - {name: NORM_RANGE_HIGH, type: string, required: false}
+        - {name: ABN_IND, type: string, required: false}
+        - {name: RAW_RESULT, type: string, required: false}
+        - {name: RAW_LAB_NAME, type: string, required: false}
+        - {name: RAW_LAB_CODE, type: string, required: false}
+        - {name: RAW_UNIT, type: string, required: false}
+
+    prescribing:
+      source: canonical_med_order
+      fields:
+        - {name: PRESCRIBINGID, type: string, required: true}
+        - {name: PATID, type: string, required: true}
+        - {name: ENCOUNTERID, type: string, required: false}
+        - {name: RX_ORDER_DATE, type: date, required: false}
+        - {name: RX_ORDER_TIME, type: time, required: false}
+        - {name: RX_START_DATE, type: date, required: false}
+        - {name: RX_START_TIME, type: time, required: false}
+        - {name: RX_END_DATE, type: date, required: false}
+        - {name: RX_END_TIME, type: time, required: false}
+        - {name: RXNORM_CUI, type: string, required: false}
+        - {name: RX_DOSE_ORDERED, type: float, required: false}
+        - {name: RX_DOSE_ORDERED_UNIT, type: string, required: false}
+        - {name: RX_ROUTE, type: string, required: false}
+        - {name: RX_FREQUENCY, type: string, required: false}
+        - {name: RX_PRN_FLAG, type: string, required: false}
+        - {name: RX_REFILLS, type: integer, required: false}
+        - {name: RX_DAYS_SUPPLY, type: integer, required: false}
+        - {name: RX_QUANTITY, type: float, required: false}
+        - {name: RX_DOSE_FORM, type: string, required: false}
+        - {name: RAW_RX_MED_NAME, type: string, required: false}
+
+    med_admin:
+      source: canonical_med_admin
+      fields:
+        - {name: MEDADMINID, type: string, required: true}
+        - {name: PATID, type: string, required: true}
+        - {name: ENCOUNTERID, type: string, required: false}
+        - {name: MEDADMIN_START_DATE, type: date, required: false}
+        - {name: MEDADMIN_START_TIME, type: time, required: false}
+        - {name: MEDADMIN_STOP_DATE, type: date, required: false}
+        - {name: MEDADMIN_STOP_TIME, type: time, required: false}
+        - {name: MEDADMIN_TYPE, type: string, required: false}
+        - {name: MEDADMIN_CODE, type: string, required: false}
+        - {name: MEDADMIN_DOSE_ADMIN, type: float, required: false}
+        - {name: MEDADMIN_DOSE_ADMIN_UNIT, type: string, required: false}
+        - {name: MEDADMIN_ROUTE, type: string, required: false}
+        - {name: RAW_MEDADMIN_MED_NAME, type: string, required: false}
+
+  value_sets:
+    SEX:
+      M: "M"
+      F: "F"
+      U: "NI"
+    ENC_TYPE:
+      inpatient: "IP"
+      outpatient: "AV"
+      emergency: "ED"
+      icu: "IP"  # ICU mapped to inpatient per PCORnet convention
+    ABN_IND:
+      H: "AH"
+      L: "AL"
+      "null": "NI"
+    RX_PRN_FLAG:
+      "true": "Y"
+      "false": "N"

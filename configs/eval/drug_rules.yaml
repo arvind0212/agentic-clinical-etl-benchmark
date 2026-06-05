@@ -1,0 +1,73 @@
+version: 1
+rules:
+  - rule_id: route_oral
+    rule_kind: route_alias
+    aliases: ["oral", "po", "by mouth"]
+    canonical_value: "oral"
+
+  - rule_id: route_intravenous
+    rule_kind: route_alias
+    aliases: ["intravenous", "iv"]
+    canonical_value: "intravenous"
+
+  - rule_id: route_intramuscular
+    rule_kind: route_alias
+    aliases: ["intramuscular", "im"]
+    canonical_value: "intramuscular"
+
+  - rule_id: route_inhalation
+    rule_kind: route_alias
+    aliases: ["inhalation", "inh", "inhaled"]
+    canonical_value: "inhalation"
+
+  - rule_id: route_subcutaneous
+    rule_kind: route_alias
+    aliases: ["subcutaneous", "subq", "sc", "sq"]
+    canonical_value: "subcutaneous"
+
+  - rule_id: frequency_qd
+    rule_kind: frequency_alias
+    aliases: ["daily", "once daily", "once-daily"]
+    canonical_value: "QD"
+    administrations_per_day: 1
+
+  - rule_id: frequency_bid
+    rule_kind: frequency_alias
+    aliases: ["twice daily", "twice-daily"]
+    canonical_value: "BID"
+    administrations_per_day: 2
+
+  - rule_id: frequency_tid
+    rule_kind: frequency_alias
+    aliases: ["three times daily", "three-times-daily"]
+    canonical_value: "TID"
+    administrations_per_day: 3
+
+  - rule_id: frequency_qid
+    rule_kind: frequency_alias
+    aliases: ["four times daily", "four-times-daily"]
+    canonical_value: "QID"
+    administrations_per_day: 4
+
+  - rule_id: frequency_q4h
+    rule_kind: frequency_alias
+    aliases: ["every 4 hours"]
+    canonical_value: "Q4H"
+    administrations_per_day: 6
+
+  - rule_id: frequency_q6h
+    rule_kind: frequency_alias
+    aliases: ["every 6 hours"]
+    canonical_value: "Q6H"
+    administrations_per_day: 4
+
+  - rule_id: frequency_q8h
+    rule_kind: frequency_alias
+    aliases: ["every 8 hours"]
+    canonical_value: "Q8H"
+    administrations_per_day: 3
+
+  - rule_id: quantity_from_sig_default
+    rule_kind: quantity_consistency
+    formula: "dose_value * administrations_per_day * days_supply"
+    precision: 6

@@ -1,0 +1,386 @@
+version: 2
+schema_name: canonical
+description: >
+  Clean, non-standardized clinical data schema for labs and medications.
+  Represents what a well-structured hospital EHR system would export as CSV.
+  NOT OMOP-shaped — mapping to OMOP/PCORnet is the benchmark task.
+
+conventions:
+  time_format: ISO-8601
+  id_type: string
+  null_representation: empty string in CSV
+  code_systems: local/institutional (not LOINC/RxNorm)
+
+tables:
+  canonical_patient:
+    description: Minimal patient context for FK linkage and OMOP PERSON ground truth
+    primary_key: patient_id
+    fields:
+      - name: patient_id
+        type: string
+        required: true
+        description: Unique patient identifier
+      - name: date_of_birth
+        type: date
+        required: true
+        description: Date of birth (for age-at-event calculations)
+      - name: sex
+        type: string
+        required: true
+        allowed_values: [M, F, U]
+        description: Biological sex
+      - name: race
+        type: string
+        required: false
+        description: Race/ethnicity (PCORnet requires; optional for OMOP)
+
+  canonical_encounter:
+    description: Minimal encounter context for FK linkage and OMOP VISIT_OCCURRENCE ground truth
+    primary_key: encounter_id
+    foreign_keys:
+      - field: patient_id
+        references: canonical_patient.patient_id
+    constraints:
+      - if_both_present_then:
+          left: discharge_datetime
+          op: ">="
+          right: admit_datetime
+    fields:
+      - name: encounter_id
+        type: string
+        required: true
+        description: Unique encounter identifier
+      - name: patient_id
+        type: string
+        required: true
+        description: FK to canonical_patient
+      - name: encounter_type
+        type: string
+        required: true
+        allowed_values: [inpatient, outpatient, emergency, icu]
+        description: Encounter classification
+      - name: admit_datetime
+        type: datetime
+        required: true
+        description: Admission/start time
+      - name: discharge_datetime
+        type: datetime
+        required: false
+        description: Discharge/end time (null for ongoing)
+      - name: department
+        type: string
+        required: false
+        description: Hospital department or unit
+
+  canonical_lab_result:
+    description: >
+      Lab result with embedded order context.
+      Single table design matches 5/6 reference datasets.
+    primary_key: lab_result_id
+    foreign_keys:
+      - field: patient_id
+        references: canonical_patient.patient_id
+      - field: encounter_id
+        references: canonical_encounter.encounter_id
+    constraints:
+      - at_least_one_of: [result_value, result_text, value_code]
+      - if_present_then_required:
+          field: value_code
+          required_fields: [value_code_system]
+      - if_both_present_then:
+          left: collection_datetime
+          op: "<="
+          right: result_datetime
+      - if_both_present_then:
+          left: reference_range_low
+          op: "<="
+          right: reference_range_high
+    fields:
+      # --- Core fields (always populated) ---
+      - name: lab_result_id
+        type: string
+        required: true
+        description: Unique result row identifier
+      - name: patient_id
+        type: string
+        required: true
+        description: FK to canonical_patient
+      - name: encounter_id
+        type: string
+        required: true
+        description: FK to canonical_encounter
+      - name: test_code
+        type: string
+        required: true
+        description: Local/institutional test code (NOT LOINC)
+      - name: test_name
+        type: string
+        required: true
+        description: Human-readable test label (e.g., "Glucose, Blood")
+      - name: result_datetime
+        type: datetime
+        required: true
+        description: When result was reported/available (or best-available lab event timestamp if reported time is not available)
+
+      # --- Optional fields (may be null) ---
+      - name: specimen_type
+        type: string
+        required: false
+        description: Specimen type (e.g., blood, urine, CSF)
+      - name: collection_datetime
+        type: datetime
+        required: false
+        description: When specimen was collected (distinct from result_datetime)
+      - name: result_value
+        type: float
+        required: false
+        description: Numeric result (null for text-only results)
+      - name: result_text
+        type: string
+        required: false
+        description: Categorical/qualitative result (e.g., "Positive")
+      - name: result_value_raw
+        type: string
+        required: false
+        description: Raw result string as exported (may include operators like "<0.1" or other modifiers)
+      - name: value_code
+        type: string
+        required: false
+        description: Coded categorical value (maps to OMOP value_as_concept_id)
+      - name: value_code_system
+        type: string
+        required: false
+        description: Code system for value_code (e.g., SNOMED)
+      - name: result_unit
+        type: string
+        required: false
+        description: Unit of measure (e.g., "mg/dL"). Null for qualitative results
+      - name: reference_range_low
+        type: float
+        required: false
+        description: Lower bound of normal reference range
+      - name: reference_range_high
+        type: float
+        required: false
+        description: Upper bound of normal reference range
+      - name: abnormal_flag
+        type: string
+        required: false
+        description: Abnormality indicator (e.g., "H", "L", "A")
+      - name: result_status
+        type: string
+        required: false
+        allowed_values: [final, preliminary, corrected]
+        description: Result finality status
+      - name: priority
+        type: string
+        required: false
+        allowed_values: [routine, stat]
+        description: Order priority
+      - name: comments
+        type: string
+        required: false
+        description: Free-text annotations (explicitly unmappable to OMOP)
+
+  canonical_med_order:
+    description: Medication prescribing/ordering intent
+    primary_key: med_order_id
+    foreign_keys:
+      - field: patient_id
+        references: canonical_patient.patient_id
+      - field: encounter_id
+        references: canonical_encounter.encounter_id
+    constraints:
+      - if_present_then_required:
+          field: dose_value
+          required_fields: [dose_unit]
+      - if_both_present_then:
+          left: stop_datetime
+          op: ">="
+          right: start_datetime
+      - if_both_present_then:
+          left: order_datetime
+          op: "<="
+          right: start_datetime
+    fields:
+      # --- Core fields (always populated) ---
+      - name: med_order_id
+        type: string
+        required: true
+        description: Unique order identifier
+      - name: patient_id
+        type: string
+        required: true
+        description: FK to canonical_patient
+      - name: encounter_id
+        type: string
+        required: true
+        description: FK to canonical_encounter
+      - name: drug_code
+        type: string
+        required: true
+        description: Local/institutional drug code (NOT RxNorm)
+      - name: drug_name
+        type: string
+        required: true
+        description: Primary drug description (e.g., "Metoprolol Tartrate 25mg Tab")
+      - name: start_datetime
+        type: datetime
+        required: true
+        description: When medication therapy starts
+
+      # --- Optional fields (may be null) ---
+      - name: generic_name
+        type: string
+        required: false
+        description: Generic drug name (tests brand vs generic ambiguity)
+      - name: strength
+        type: string
+        required: false
+        description: Product strength (e.g., "25mg")
+      - name: dose_value
+        type: float
+        required: false
+        description: Ordered dose amount
+      - name: dose_unit
+        type: string
+        required: false
+        description: Ordered dose unit (e.g., "mg", "mL")
+      - name: route
+        type: string
+        required: false
+        description: Route of administration (e.g., "oral", "IV")
+      - name: frequency
+        type: string
+        required: false
+        description: Dosing frequency as free text (e.g., "BID", "Q8H")
+      - name: form
+        type: string
+        required: false
+        description: Dose form (e.g., "tablet", "injection")
+      - name: prn_flag
+        type: boolean
+        required: false
+        description: As-needed flag
+      - name: order_datetime
+        type: datetime
+        required: false
+        description: When order was placed (distinct from start_datetime)
+      - name: stop_datetime
+        type: datetime
+        required: false
+        description: When medication therapy ends (null for ongoing)
+      - name: order_status
+        type: string
+        required: false
+        allowed_values: [active, completed, cancelled]
+        description: Order status (cancelled orders excluded from OMOP)
+      - name: indication
+        type: string
+        required: false
+        description: Reason for prescribing (free text)
+      - name: quantity
+        type: float
+        required: false
+        description: Quantity ordered/dispensed
+      - name: days_supply
+        type: integer
+        required: false
+        description: Duration of supply in days
+      - name: refills
+        type: integer
+        required: false
+        description: Number of refills authorized
+
+  canonical_med_admin:
+    description: >
+      Actual medication administration events.
+      Distinct from orders to capture order-admin discrepancies.
+    primary_key: med_admin_id
+    foreign_keys:
+      - field: med_order_id
+        references: canonical_med_order.med_order_id
+        required: false
+      - field: patient_id
+        references: canonical_patient.patient_id
+      - field: encounter_id
+        references: canonical_encounter.encounter_id
+    constraints:
+      - at_least_one_of: [dose_given, infusion_rate]
+      - if_present_then_required:
+          field: dose_given
+          required_fields: [dose_given_unit]
+      - if_present_then_required:
+          field: dose_given_unit
+          required_fields: [dose_given]
+      - if_present_then_required:
+          field: infusion_rate
+          required_fields: [infusion_rate_unit]
+      - if_present_then_required:
+          field: infusion_rate_unit
+          required_fields: [infusion_rate]
+      - if_both_present_then:
+          left: admin_end_datetime
+          op: ">="
+          right: admin_datetime
+    fields:
+      # --- Core fields (always populated) ---
+      - name: med_admin_id
+        type: string
+        required: true
+        description: Unique administration event identifier
+      - name: patient_id
+        type: string
+        required: true
+        description: FK to canonical_patient
+      - name: encounter_id
+        type: string
+        required: true
+        description: FK to canonical_encounter
+      - name: drug_code
+        type: string
+        required: true
+        description: Local drug code (may differ from order if substitution)
+      - name: drug_name
+        type: string
+        required: true
+        description: Administered drug description
+      - name: admin_datetime
+        type: datetime
+        required: true
+        description: Start of administration
+
+      # --- Optional fields (may be null) ---
+      - name: med_order_id
+        type: string
+        required: false
+        description: FK to canonical_med_order (null for orphan admins)
+      - name: admin_end_datetime
+        type: datetime
+        required: false
+        description: End of administration (for infusions; null for bolus)
+      - name: dose_given
+        type: float
+        required: false
+        description: Actual dose administered (null for rate-only records)
+      - name: dose_given_unit
+        type: string
+        required: false
+        description: Unit of administered dose
+      - name: route
+        type: string
+        required: false
+        description: Administration route
+      - name: infusion_rate
+        type: float
+        required: false
+        description: Rate for continuous infusions
+      - name: infusion_rate_unit
+        type: string
+        required: false
+        description: Unit for infusion rate (e.g., "mL/hr", "mcg/kg/min")
+      - name: admin_type
+        type: string
+        required: false
+        allowed_values: [bolus, continuous, loading]
+        description: Administration pattern type

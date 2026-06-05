@@ -1,0 +1,24 @@
+version: 1
+exceptions:
+  - table: measurement
+    field: measurement_datetime
+    rule_id: measurement_datetime_from_result_datetime
+    enabled: true
+    rationale: >-
+      Accept agent outputs that preserve canonical result_datetime when the
+      deterministic OMOP exporter instead preferred collection_datetime.
+  - table: measurement
+    field: measurement_date
+    rule_id: measurement_date_from_result_datetime
+    enabled: true
+    rationale: >-
+      Accept agent outputs that preserve the date of canonical result_datetime
+      when the deterministic OMOP exporter instead preferred collection_datetime.
+  - table: drug_exposure
+    field: drug_exposure_end_date
+    rule_id: drug_exposure_end_date_from_start_date_when_stop_missing
+    enabled: true
+    rationale: >-
+      Accept start-date fallback when canonical stop_datetime is missing and the
+      deterministic OMOP exporter instead used days_supply before falling back
+      to start_date.

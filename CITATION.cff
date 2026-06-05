@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Benchmarking Agentic Clinical ETL Under Cumulative Heterogeneity: A Synthetic-Only Evaluation of LLM Architectures for OMOP Standardisation"
+abstract: >-
+  A fully synthetic benchmark for evaluating whether LLM agents preserve clinical
+  meaning during laboratory and medication ETL to the OMOP common data model
+  under five cumulative layers of recoverable source heterogeneity. Compares
+  three agent architectures (schema-reasoning, terminology-assisted, and
+  sandboxed workspace) with deterministic ground-truth scoring and semantic
+  error axes.
+type: software
+authors:
+  - given-names: Arvind
+    family-names: Guruprasad
+    affiliation: "Karolinska Institutet"
+    email: arvind.guruprasad@stud.ki.se
+year: 2026
+license: MIT
+keywords:
+  - synthetic clinical data
+  - OMOP CDM
+  - PCORnet
+  - ETL
+  - LLM agents
+  - benchmark

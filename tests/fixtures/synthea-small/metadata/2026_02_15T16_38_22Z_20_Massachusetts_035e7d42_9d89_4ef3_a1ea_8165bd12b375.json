@@ -1,0 +1,19 @@
+{
+  "runID": "035e7d42-9d89-4ef3-a1ea-8165bd12b375",
+  "seed": 42,
+  "clinicianSeed": 1771173502977,
+  "referenceTime": "20260215",
+  "endTime": "20260215",
+  "version": "master-branch-latest\n",
+  "patientCount": 20,
+  "providerCount": 1327,
+  "payerCount": 9,
+  "javaVersion": "21.0.10",
+  "generate.thread_pool_size": -1,
+  "generatorThreads": 20,
+  "runStartTime": "2026-02-15T16:38:22Z",
+  "runTimeInSeconds": 22,
+  "exporter.years_of_history": "5",
+  "state": "Massachusetts",
+  "modules": "asthma;hypertension;metabolic_syndrome_disease;metabolic_syndrome_care"
+}

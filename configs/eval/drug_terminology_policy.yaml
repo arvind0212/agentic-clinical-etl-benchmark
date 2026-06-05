@@ -1,0 +1,102 @@
+version: 1
+by_standard_code:
+  "1719286":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["4603"]
+  "1998774":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["1347", "1348"]
+      brand_generic:
+        accepted_alternate_codes: ["1998773"]
+  "2001499":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["11248"]
+  "245314":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["435"]
+  "308136":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["17767"]
+      brand_generic:
+        accepted_alternate_codes: ["212542"]
+  "310325":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["24947"]
+      brand_generic:
+        accepted_alternate_codes: ["635970"]
+  "310798":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["5487"]
+  "313988":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["4603"]
+      brand_generic:
+        accepted_alternate_codes: ["200809"]
+  "314076":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["29046"]
+      brand_generic:
+        accepted_alternate_codes: ["104377", "206765"]
+  "351109":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["19831"]
+      brand_generic:
+        accepted_alternate_codes: ["616817"]
+  "351137":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["435"]
+  "573621":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["435"]
+  "630208":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["435"]
+  "745752":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["435"]
+      brand_generic:
+        accepted_alternate_codes: ["2123072"]
+  "859088":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["435"]
+      brand_generic:
+        accepted_alternate_codes: ["2123076"]
+  "860975":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["6809", "235743"]
+      brand_generic:
+        accepted_alternate_codes: ["860977"]
+  "895996":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["41126", "50121"]
+      brand_generic:
+        accepted_alternate_codes: ["895994"]
+  "896001":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["41126", "50121"]
+      brand_generic:
+        accepted_alternate_codes: ["895999"]
+  "896209":
+    by_relationship_type:
+      ingredient_alias:
+        accepted_alternate_codes: ["284635"]
+      brand_generic:
+        accepted_alternate_codes: ["896212", "2110513"]

@@ -1,0 +1,890 @@
+version: 1
+seed: 42
+
+labs:
+  defaults:
+    specimen_type: Blood
+    collection_offset_minutes:
+      min: 15
+      max: 240
+    reference_ranges:
+      default:
+        low: 4.0
+        high: 6.0
+      by_sex:
+        M:
+          low: 4.0
+          high: 6.0
+        F:
+          low: 4.0
+          high: 6.0
+        U:
+          low: 4.0
+          high: 6.0
+    result_status_weights:
+      final: 0.9
+      preliminary: 0.05
+      corrected: 0.05
+    priority_weights:
+      routine: 0.9
+      stat: 0.1
+    result_value_raw:
+      operator_prob: 0.05
+      operator_choices: ["<", ">"]
+    comments_templates:
+      - "Specimen adequate."
+      - "Result confirmed by repeat analysis."
+    comments_probability: 0.1
+  by_standard_code:
+    LOINC:
+      # --- Existing ---
+      "4548-4":  # HbA1c
+        specimen_type: Blood
+        result_unit: "%"
+        collection_offset_minutes:
+          min: 30
+          max: 180
+        reference_ranges:
+          default:
+            low: 4.0
+            high: 6.0
+
+      # --- BMP (Basic Metabolic Panel) ---
+      "2339-0":  # Glucose
+        specimen_type: Blood
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 70
+            high: 100
+      "6299-2":  # BUN
+        specimen_type: Blood
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 7
+            high: 20
+      "38483-4":  # Creatinine (sex-specific)
+        specimen_type: Blood
+        result_unit: "mg/dL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 0.7
+              high: 1.3
+            F:
+              low: 0.6
+              high: 1.1
+          default:
+            low: 0.6
+            high: 1.3
+      "49765-1":  # Calcium
+        specimen_type: Blood
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 8.5
+            high: 10.5
+      "2947-0":  # Sodium
+        specimen_type: Blood
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 136
+            high: 145
+      "6298-4":  # Potassium
+        specimen_type: Blood
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 3.5
+            high: 5.0
+      "2069-3":  # Chloride
+        specimen_type: Blood
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 98
+            high: 106
+      "20565-8":  # CO2
+        specimen_type: Blood
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 23
+            high: 29
+
+      # --- CMP additions (liver function) ---
+      "1742-6":  # ALT (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "U/L"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 7
+              high: 56
+            F:
+              low: 7
+              high: 45
+          default:
+            low: 7
+            high: 56
+      "1920-8":  # AST (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "U/L"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 10
+              high: 40
+            F:
+              low: 9
+              high: 32
+          default:
+            low: 9
+            high: 40
+      "42719-5":  # Bilirubin total
+        specimen_type: Blood
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 0.1
+            high: 1.2
+      "1975-2":  # Bilirubin serum
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 0.1
+            high: 1.2
+      "1751-7":  # Albumin
+        specimen_type: "Serum or Plasma"
+        result_unit: "g/dL"
+        reference_ranges:
+          default:
+            low: 3.5
+            high: 5.0
+      "2885-2":  # Total protein
+        specimen_type: "Serum or Plasma"
+        result_unit: "g/dL"
+        reference_ranges:
+          default:
+            low: 6.0
+            high: 8.3
+      "10834-0":  # Globulin
+        specimen_type: "Serum or Plasma"
+        result_unit: "g/dL"
+        reference_ranges:
+          default:
+            low: 2.0
+            high: 3.5
+      "6768-6":  # ALP (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "U/L"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 44
+              high: 147
+            F:
+              low: 35
+              high: 104
+          default:
+            low: 35
+            high: 147
+      "33037-3":  # Anion gap
+        specimen_type: "Serum or Plasma"
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 3
+            high: 11
+
+      # --- CBC (Complete Blood Count) ---
+      "26464-8":  # WBC
+        specimen_type: Blood
+        result_unit: "10*3/uL"
+        reference_ranges:
+          default:
+            low: 4.5
+            high: 11.0
+      "26453-1":  # RBC (sex-specific)
+        specimen_type: Blood
+        result_unit: "10*6/uL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 4.7
+              high: 6.1
+            F:
+              low: 4.2
+              high: 5.4
+          default:
+            low: 4.2
+            high: 6.1
+      "718-7":  # Hemoglobin (sex-specific)
+        specimen_type: Blood
+        result_unit: "g/dL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 13.5
+              high: 17.5
+            F:
+              low: 12.0
+              high: 16.0
+          default:
+            low: 12.0
+            high: 17.5
+      "20570-8":  # Hematocrit (sex-specific)
+        specimen_type: Blood
+        result_unit: "%"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 38.3
+              high: 48.6
+            F:
+              low: 35.5
+              high: 44.9
+          default:
+            low: 35.5
+            high: 48.6
+      "30428-7":  # MCV
+        specimen_type: Blood
+        result_unit: "fL"
+        reference_ranges:
+          default:
+            low: 80
+            high: 100
+      "785-6":  # MCH
+        specimen_type: Blood
+        result_unit: "pg"
+        reference_ranges:
+          default:
+            low: 27
+            high: 33
+      "786-4":  # MCHC
+        specimen_type: Blood
+        result_unit: "g/dL"
+        reference_ranges:
+          default:
+            low: 31.5
+            high: 35.5
+      "30385-9":  # RDW
+        specimen_type: Blood
+        result_unit: "%"
+        reference_ranges:
+          default:
+            low: 11.5
+            high: 14.5
+      "26515-7":  # Platelets
+        specimen_type: Blood
+        result_unit: "10*3/uL"
+        reference_ranges:
+          default:
+            low: 150
+            high: 400
+
+      # --- Thyroid ---
+      "3016-3":  # TSH
+        specimen_type: "Serum or Plasma"
+        result_unit: "mIU/L"
+        reference_ranges:
+          default:
+            low: 0.4
+            high: 4.0
+      "3024-7":  # Free T4
+        specimen_type: "Serum or Plasma"
+        result_unit: "ng/dL"
+        reference_ranges:
+          default:
+            low: 0.8
+            high: 1.8
+
+      # --- Cardiac ---
+      "10230-1":  # LVEF (echocardiogram-derived, not a blood test)
+        specimen_type: null
+        result_unit: "%"
+        reference_ranges:
+          default:
+            low: 55
+            high: 70
+
+      # --- Lipid Panel ---
+      "18262-6":  # LDL Cholesterol
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 0
+            high: 100
+      "2093-3":  # Total Cholesterol
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 0
+            high: 200
+      "2571-8":  # Triglycerides
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 0
+            high: 150
+      "2085-9":  # HDL Cholesterol (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 40
+              high: 60
+            F:
+              low: 50
+              high: 60
+          default:
+            low: 40
+            high: 60
+
+      # --- BMP serum variants ---
+      "17861-6":  # Calcium [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 8.5
+            high: 10.5
+      "2345-7":  # Glucose [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 70
+            high: 100
+      "3094-0":  # BUN [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 7
+            high: 20
+      "2160-0":  # Creatinine [Serum/Plasma] (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 0.7
+              high: 1.3
+            F:
+              low: 0.6
+              high: 1.1
+          default:
+            low: 0.6
+            high: 1.3
+      "2951-2":  # Sodium [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 136
+            high: 145
+      "2823-3":  # Potassium [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 3.5
+            high: 5.0
+      "2075-0":  # Chloride [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 98
+            high: 106
+      "2028-9":  # CO2 total [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mmol/L"
+        reference_ranges:
+          default:
+            low: 23
+            high: 29
+      "33914-3":  # GFR/eGFR (MDRD) [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mL/min"
+        reference_ranges:
+          default:
+            low: 60
+            high: 120
+
+      # --- Iron studies and magnesium ---
+      "19123-9":  # Magnesium [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "mg/dL"
+        reference_ranges:
+          default:
+            low: 1.7
+            high: 2.2
+      "2276-4":  # Ferritin [Serum/Plasma] (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "ug/L"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 24
+              high: 336
+            F:
+              low: 11
+              high: 307
+          default:
+            low: 11
+            high: 336
+      "2498-4":  # Iron [Serum/Plasma] (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "ug/dL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 65
+              high: 176
+            F:
+              low: 50
+              high: 170
+          default:
+            low: 50
+            high: 176
+      "2500-7":  # TIBC [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "ug/dL"
+        reference_ranges:
+          default:
+            low: 250
+            high: 370
+      "2502-3":  # Iron saturation [Serum/Plasma] (sex-specific)
+        specimen_type: "Serum or Plasma"
+        result_unit: "%"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 20
+              high: 50
+            F:
+              low: 15
+              high: 50
+          default:
+            low: 15
+            high: 50
+
+      # --- CBC automated-count alternate LOINCs ---
+      "6690-2":  # WBC [automated count]
+        specimen_type: Blood
+        result_unit: "10*3/uL"
+        reference_ranges:
+          default:
+            low: 4.5
+            high: 11.0
+      "789-8":  # RBC [automated count] (sex-specific)
+        specimen_type: Blood
+        result_unit: "10*6/uL"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 4.7
+              high: 6.1
+            F:
+              low: 4.2
+              high: 5.4
+          default:
+            low: 4.2
+            high: 6.1
+      "4544-3":  # Hematocrit [automated count] (sex-specific)
+        specimen_type: Blood
+        result_unit: "%"
+        reference_ranges:
+          by_sex:
+            M:
+              low: 38.3
+              high: 48.6
+            F:
+              low: 35.5
+              high: 44.9
+          default:
+            low: 35.5
+            high: 48.6
+      "787-2":  # MCV [automated count]
+        specimen_type: Blood
+        result_unit: "fL"
+        reference_ranges:
+          default:
+            low: 80
+            high: 100
+      "788-0":  # RDW-CV [automated count]
+        specimen_type: Blood
+        result_unit: "%"
+        reference_ranges:
+          default:
+            low: 11.5
+            high: 14.5
+      "777-3":  # Platelets [automated count]
+        specimen_type: Blood
+        result_unit: "10*3/uL"
+        reference_ranges:
+          default:
+            low: 150
+            high: 400
+
+      # --- CBC morphology ---
+      "32207-3":  # Platelet distribution width (PDW)
+        specimen_type: Blood
+        result_unit: "fL"
+        reference_ranges:
+          default:
+            low: 9.0
+            high: 17.0
+      "32623-1":  # Mean platelet volume (MPV)
+        specimen_type: Blood
+        result_unit: "fL"
+        reference_ranges:
+          default:
+            low: 7.5
+            high: 12.5
+
+      # --- Cardiac markers ---
+      "33762-6":  # NT-proBNP [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "pg/mL"
+        reference_ranges:
+          default:
+            low: 0
+            high: 125
+      "89579-7":  # Troponin I high sensitivity [Serum/Plasma]
+        specimen_type: "Serum or Plasma"
+        result_unit: "pg/mL"
+        reference_ranges:
+          default:
+            low: 0
+            high: 53
+
+      # --- NYHA functional classification (non-laboratory assessments) ---
+      "88020-3":  # NYHA functional capacity
+        specimen_type: null
+        result_unit: "{score}"
+        reference_ranges:
+          default:
+            low: 1
+            high: 4
+      "88021-1":  # NYHA objective assessment
+        specimen_type: null
+        result_unit: "{score}"
+        reference_ranges:
+          default:
+            low: 1
+            high: 4
+
+med_orders:
+  defaults:
+    route: oral
+    frequency: QD
+    form: tablet
+    dose_value: 10
+    dose_unit: mg
+    prn_probability: 0.05
+    order_offset_hours:
+      min: 0
+      max: 24
+    order_status_weights:
+      active: 0.7
+      completed: 0.25
+      cancelled: 0.05
+    days_supply_range:
+      min: 7
+      max: 30
+    refills_weights:
+      0: 0.7
+      1: 0.2
+      2: 0.1
+    dose_variance_pct: 0.05
+  by_standard_code:
+    RxNorm:
+      # --- Existing oral antihypertensives ---
+      "310798":
+        generic_name: hydrochlorothiazide
+        strength: "25 mg"
+        dose_value: 25
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+      "308136":
+        generic_name: amlodipine
+        strength: "2.5 mg"
+        dose_value: 2.5
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+      "314076":
+        generic_name: lisinopril
+        strength: "10 mg"
+        dose_value: 10
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+
+      # --- Existing inhalers ---
+      "351109":
+        generic_name: budesonide
+        strength: "0.25 mg/mL"
+        dose_value: 0.5
+        dose_unit: mg
+        route: inhalation
+        frequency: BID
+        form: suspension
+      "351137":
+        generic_name: albuterol
+        strength: "0.21 mg/mL"
+        dose_value: 0.63
+        dose_unit: mg
+        route: inhalation
+        frequency: Q6H
+        form: solution
+        prn_flag: true
+
+      # --- IV Injectables ---
+      "313002":
+        generic_name: sodium chloride 0.9%
+        strength: "9 mg/mL"
+        dose_value: 1000
+        dose_unit: mL
+        route: intravenous
+        frequency: QD
+        form: solution
+      "1740467":
+        generic_name: ondansetron
+        strength: "2 mg/mL"
+        dose_value: 4
+        dose_unit: mg
+        route: intravenous
+        frequency: Q8H
+        form: injection
+      "1732136":
+        generic_name: morphine sulfate
+        strength: "5 mg/mL"
+        dose_value: 5
+        dose_unit: mg
+        route: intravenous
+        frequency: Q4H
+        form: injection
+        prn_flag: true
+      "1659149":
+        generic_name: piperacillin/tazobactam
+        strength: "4000 mg / 500 mg"
+        dose_value: 4500
+        dose_unit: mg
+        route: intravenous
+        frequency: Q8H
+        form: injection
+      "1656318":
+        generic_name: cefotaxime
+        strength: "2000 mg"
+        dose_value: 2000
+        dose_unit: mg
+        route: intravenous
+        frequency: Q8H
+        form: injection
+      "1659263":
+        generic_name: heparin
+        strength: "5000 UNT/mL"
+        dose_value: 5000
+        dose_unit: UNT
+        route: subcutaneous
+        frequency: BID
+        form: injection
+      "1719286":
+        generic_name: furosemide
+        strength: "10 mg/mL"
+        dose_value: 40
+        dose_unit: mg
+        route: intravenous
+        frequency: BID
+        form: injection
+
+      # --- Oral medications ---
+      "198014":
+        generic_name: naproxen
+        strength: "500 mg"
+        dose_value: 500
+        dose_unit: mg
+        route: oral
+        frequency: BID
+        form: tablet
+      "197541":
+        generic_name: colchicine
+        strength: "0.6 mg"
+        dose_value: 0.6
+        dose_unit: mg
+        route: oral
+        frequency: BID
+        form: tablet
+      "197319":
+        generic_name: allopurinol
+        strength: "100 mg"
+        dose_value: 100
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+      "966222":
+        generic_name: levothyroxine
+        strength: "0.075 mg"
+        dose_value: 0.075
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+      "308971":
+        generic_name: carbamazepine
+        strength: "20 mg/mL"
+        dose_value: 200
+        dose_unit: mg
+        route: oral
+        frequency: BID
+        form: suspension
+      "197591":
+        generic_name: diazepam
+        strength: "5 mg"
+        dose_value: 5
+        dose_unit: mg
+        route: oral
+        frequency: TID
+        form: tablet
+      "204892":
+        generic_name: clonazepam
+        strength: "0.25 mg"
+        dose_value: 0.25
+        dose_unit: mg
+        route: oral
+        frequency: BID
+        form: tablet
+
+      # --- Inhalers (new) ---
+      "896209":
+        generic_name: fluticasone/salmeterol
+        strength: "0.25 mg/0.05 mg"
+        dose_value: 0.25
+        dose_unit: mg
+        route: inhalation
+        frequency: BID
+        form: dry powder inhaler
+      "245314":
+        generic_name: albuterol
+        strength: "5 mg/mL"
+        dose_value: 2.5
+        dose_unit: mg
+        route: inhalation
+        frequency: Q6H
+        form: solution
+
+      # --- New oral medications ---
+      "313988":  # Furosemide 40 MG Oral Tablet
+        generic_name: furosemide
+        strength: "40 mg"
+        dose_value: 40
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+      "860975":  # Metformin 500 MG ER Oral Tablet
+        generic_name: metformin
+        strength: "500 mg"
+        dose_value: 500
+        dose_unit: mg
+        route: oral
+        frequency: BID
+        form: tablet
+      "310325":  # Ferrous sulfate 325 MG Oral Tablet
+        generic_name: ferrous sulfate
+        strength: "325 mg"
+        dose_value: 325
+        dose_unit: mg
+        route: oral
+        frequency: QD
+        form: tablet
+
+      # --- Albuterol inhaler variants ---
+      "630208":  # Albuterol 0.83 MG/ML Inhalation Solution
+        generic_name: albuterol
+        strength: "0.83 mg/mL"
+        dose_value: 2.5
+        dose_unit: mg
+        route: inhalation
+        frequency: Q6H
+        form: solution
+        prn_flag: true
+      "745752":  # Albuterol 0.09 MG/ACTUAT MDI [ProAir]
+        generic_name: albuterol
+        strength: "0.09 mg/actuat"
+        dose_value: 0.18
+        dose_unit: mg
+        route: inhalation
+        frequency: Q6H
+        form: inhaler
+        prn_flag: true
+      "859088":  # Albuterol 0.09 MG/ACTUAT MDI [Ventolin]
+        generic_name: albuterol
+        strength: "0.09 mg/actuat"
+        dose_value: 0.18
+        dose_unit: mg
+        route: inhalation
+        frequency: Q6H
+        form: inhaler
+        prn_flag: true
+
+      # --- ICS MDI inhalers ---
+      "895996":  # Fluticasone 0.044 MG/ACTUAT MDI [Flovent] (low dose)
+        generic_name: fluticasone
+        strength: "0.044 mg/actuat"
+        dose_value: 0.088
+        dose_unit: mg
+        route: inhalation
+        frequency: BID
+        form: inhaler
+      "896001":  # Fluticasone 0.11 MG/ACTUAT MDI [Flovent] (medium dose)
+        generic_name: fluticasone
+        strength: "0.11 mg/actuat"
+        dose_value: 0.22
+        dose_unit: mg
+        route: inhalation
+        frequency: BID
+        form: inhaler
+      "1998774":  # Beclomethasone 0.04 MG/ACTUAT MDI [Qvar]
+        generic_name: beclomethasone
+        strength: "0.04 mg/actuat"
+        dose_value: 0.08
+        dose_unit: mg
+        route: inhalation
+        frequency: BID
+        form: inhaler
+
+      # --- Injectable supplement ---
+      "2001499":  # Vitamin B12 5 MG/ML Injectable Solution
+        generic_name: cyanocobalamin
+        strength: "5 mg/mL"
+        dose_value: 1
+        dose_unit: mg
+        route: intramuscular
+        frequency: QD
+        form: injection
+
+med_admin:
+  orphan_fraction: 0.05
+  dose_variance_pct: 0.02
+  max_admin_days: 30
+  admin_type_weights:
+    bolus: 0.95
+    continuous: 0.05
+    loading: 0.0
